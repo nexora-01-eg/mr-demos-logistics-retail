@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+<!-- ملاحظة للمطوّر: بيانات التواصل (تليفون / إيميل / عنوان) في الصفحة دي placeholders للديمو — تُستبدل ببيانات العميل الحقيقية قبل إرسال الديمو. -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>معينك — استشارة طبية أونلاين</title>
-<meta name="description" content="معينك: استشارة طبية بالفيديو مع أطباء في التخصصات المختلفة، ووصفة إلكترونية ومتابعة، بدون انتظار في العيادة.">
+<title>معينك — تأجير معدات للورش والمواقع</title>
+<meta name="description" content="معينك: تأجير معدات بناء باليوم والأسبوع والشهر — سقالات، خلاطات، مولدات، دكاكات، بتسليم في الموقع وصيانة على حسابنا.">
 <meta name="theme-color" content="#F7FBFA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,12 +17,12 @@
 <body><header class="hdr">
   <div class="wrap hdr-in">
     <a class="brand" href="index.html">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg></span>
-      <span>معينك<small>Mu3eenak</small></span>
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span>
+      <span>معينك<small>Mu3eenak Equipment Rental</small></span>
     </a>
-    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#features">التخصصات</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a></nav>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="catalog.html">المعدات</a><a href="#menu">الأسعار</a><a href="#info">التوصيل</a><a href="#contact">تواصل</a></nav>
     <div class="hdr-cta">
-      <a class="btn btn-primary" href="#contact">احجز استشارة</a>
+      <a class="btn btn-primary" href="#contact">احجز معدات</a>
     </div>
     <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
   </div>
@@ -30,148 +31,147 @@
   <div class="drawer-scrim"></div>
   <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
     <button class="drawer-close" aria-label="إغلاق">✕</button>
-    <a href="index.html">الرئيسية</a><a href="#features">التخصصات</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a>
-    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">احجز استشارة</a>
+    <a href="index.html">الرئيسية</a><a href="catalog.html">المعدات</a><a href="#menu">الأسعار</a><a href="#info">التوصيل</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">احجز معدات</a>
   </div>
 </div><section class="hero">
   <div class="wrap hero-in">
     <div class="hero-copy reveal">
-      <span class="eyebrow">استشارات طبية أونلاين</span>
-      <h1>دكتور في تخصصك، في نفس اليوم، من البيت</h1>
-      <p class="lede">استشارة فيديو مع أطباء معتمدين، ووصفة إلكترونية ومتابعة. بدون انتظار في العيادة وبدون مواصلات.</p>
-      <div class="hero-actions"><a class="btn btn-primary" href="#pricing">احجز استشارة</a><a class="btn btn-ghost" href="#features">شوف التخصصات</a></div>
-      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> <b>مواعيد في نفس اليوم</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg> <b>أطباء معتمدون</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg> <b>متابعة ٧ أيام</b></span></div>
+      <span class="eyebrow">تأجير معدات — القاهرة الكبرى</span>
+      <h1>معدات موقعك تتأجر باليوم أو بالشهر، وتوصل جاهزة</h1>
+      <p class="lede">سقالات وخلاطات ومولدات ودكاكات، بتسليم في الموقع خلال 24 ساعة وصيانة على حسابنا. تأمين مسترد بعد الاستلام.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#shop">اتفرج على المعدات</a><a class="btn btn-ghost" href="#contact">احجز معدات</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg> <b>تسليم خلال 24 ساعة</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3a5 5 0 0 0-4.6 7L3 17.4 6.6 21l7.4-7.4A5 5 0 0 0 21 9l-3 1-2-2 1-3a5 5 0 0 0-2-2Z"/></svg> <b>صيانة على حسابنا</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg> <b>تأمين مسترد</b></span></div>
     </div>
-    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="طبيب بيتكلم مع مريض عبر فيديو في عيادة حديثة" width="1600" height="900" fetchpriority="high"><div class="float-card" style="inset-block-end:18px;inset-inline-start:18px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 11a3 3 0 1 0 0-6"/><path d="M17.5 20a5.5 5.5 0 0 0-2-4.3"/></svg><div><b>١٤ تخصص</b><br><span class="small">أطباء في القاهرة والجيزة</span></div></div></div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="مخزن معدات تأجير فيه سقالات وخلاطة ومولد" width="1600" height="900" fetchpriority="high">
+      </div>
   </div>
-</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">١٤</b><span>تخصص متاح</span></div><div class="stat"><b class="num">٥ دقايق</b><span>متوسط الانتظار</span></div><div class="stat"><b class="num">٤.٧</b><span>تقييم الأطباء</span></div><div class="stat"><b class="num">٧ أيام</b><span>متابعة مجانية</span></div></div></div></section><section class="section surface-2" id="features"><div class="wrap">
+</section><section class="section section--tight"><div class="wrap"><div class="cat-strip reveal"><a class="cat" href="catalog.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg><span>سقالات</span></a><a class="cat" href="catalog.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg><span>خلاطات وخرسانة</span></a><a class="cat" href="catalog.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-7 4 14L16 12h5"/></svg><span>مولدات</span></a><a class="cat" href="catalog.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3a5 5 0 0 0-4.6 7L3 17.4 6.6 21l7.4-7.4A5 5 0 0 0 21 9l-3 1-2-2 1-3a5 5 0 0 0-2-2Z"/></svg><span>دك وتربة</span></a><a class="cat" href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7l9 9-7 7-9-9V4Z"/><circle cx="8.5" cy="8.5" r="1.4"/></svg><span>باقات</span></a><a class="cat" href="#info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg><span>تسليم</span></a></div></div></section><section class="section" id="shop" style="padding-block-start:0"><div class="wrap"><div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">الأكثر تأجيراً</span>
+    <h2 style="margin-block:12px 10px">معدات جاهزة للتسليم بكرة</h2>
+    <p class="lede">الأسعار باليوم شاملة الصيانة. الأسبوع والشهر عليهم خصم.</p>
+  </div>
+  
+</div><div class="pill-row reveal" data-filter-group style="margin-block:18px 20px"><button class="chip" data-filter="all" aria-pressed="true">الكل</button><button class="chip" data-filter="scaffold" aria-pressed="false">سقالات</button><button class="chip" data-filter="mixer" aria-pressed="false">خلاطات</button><button class="chip" data-filter="power" aria-pressed="false">مولدات</button><button class="chip" data-filter="compactor" aria-pressed="false">دكاكات</button></div><div class="grid g4"><article class="tile reveal reveal-d1" data-cat="scaffold">
+      <div class="tile-img"><img src="assets/p1.webp" alt="طقم سقالة حديد" width="800" height="800" loading="lazy"><span class="tag" style="position:absolute;inset-block-start:10px;inset-inline-start:10px">الأكثر طلباً</span></div>
+      <div class="tile-body">
+        <h3>طقم سقالة حديد</h3>
+        <span class="small">4 إطارات + ألواح + قواعد</span>
+        <div class="tile-price"><b class="num">120</b><span class="small">ج.م</span></div>
+        <button class="btn btn-ghost" data-add style="min-height:40px;padding:.5em 1em;font-size:.85rem;margin-block-start:10px">أضف للحجز</button>
+      </div>
+    </article><article class="tile reveal reveal-d2" data-cat="mixer">
+      <div class="tile-img"><img src="assets/p2.webp" alt="خلاطة خرسانة" width="800" height="800" loading="lazy"></div>
+      <div class="tile-body">
+        <h3>خلاطة خرسانة 140 لتر</h3>
+        <span class="small">كهرباء 220 فولت</span>
+        <div class="tile-price"><b class="num">350</b><span class="small">ج.م</span></div>
+        <button class="btn btn-ghost" data-add style="min-height:40px;padding:.5em 1em;font-size:.85rem;margin-block-start:10px">أضف للحجز</button>
+      </div>
+    </article><article class="tile reveal reveal-d3" data-cat="power">
+      <div class="tile-img"><img src="assets/p3.webp" alt="مولد كهرباء" width="800" height="800" loading="lazy"></div>
+      <div class="tile-body">
+        <h3>مولد كهرباء 5 كيلو</h3>
+        <span class="small">بنزين · تشغيل يدوي</span>
+        <div class="tile-price"><b class="num">450</b><span class="small">ج.م</span></div>
+        <button class="btn btn-ghost" data-add style="min-height:40px;padding:.5em 1em;font-size:.85rem;margin-block-start:10px">أضف للحجز</button>
+      </div>
+    </article><article class="tile reveal reveal-d1" data-cat="compactor">
+      <div class="tile-img"><img src="assets/p4.webp" alt="دكاك أرضيات" width="800" height="800" loading="lazy"></div>
+      <div class="tile-body">
+        <h3>دكاك أرضيات</h3>
+        <span class="small">بنزين · لوح 50 سم</span>
+        <div class="tile-price"><b class="num">300</b><span class="small">ج.م</span></div>
+        <button class="btn btn-ghost" data-add style="min-height:40px;padding:.5em 1em;font-size:.85rem;margin-block-start:10px">أضف للحجز</button>
+      </div>
+    </article></div></div></section><section class="section surface-2" id="menu"><div class="wrap" style="max-width:900px">
   <div class="kicker reveal">
   <div style="max-width:44rem">
-    <span class="eyebrow">التخصصات</span>
-    <h2 style="margin-block:12px 10px">بنغطي اللي بتدور عليه أغلب الوقت</h2>
-    <p class="lede">لو حالتك محتاجة فحص سريري أو طوارئ، بنقولك تروح فين بدل ما نحجزلك استشارة مش مناسبة.</p>
+    <span class="eyebrow">الأسعار</span>
+    <h2 style="margin-block:12px 10px">باقات الإيجار — كل معدة</h2>
+    <p class="lede">اليومي للأعمال القصيرة، والأسبوعي والشهري للورش والمشاريع.</p>
   </div>
   
 </div>
-  <div class="grid" style="grid-template-columns:1.25fr .75fr">
-    <article class="card reveal" style="grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
-      <div>
-        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg></div>
-        <h3>باطنة وأطفال</h3>
-        <p style="margin-block-start:8px">كشف عام، متابعة أمراض مزمنة، واستشارات أطفال من حديثي الولادة لـ١٢ سنة.</p>
-      </div>
-      <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>باطنة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>أطفال وحديثي الولادة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تغذية</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>جلدية</span></li></ul>
-    </article>
-    <article class="card reveal reveal-d1">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>نفسية</h3><p style="margin-block-start:8px">جلسات مع أخصائي نفسي معتمد، بسرية كاملة وبدون تشخيص تلقائي.</p></article><article class="card reveal reveal-d2">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></div><h3>متابعة بالتحاليل</h3><p style="margin-block-start:8px">ارفع صورة التحاليل أو الأشعة، والدكتور يراجعها قبل الاستشارة.</p></article>
-  </div>
-</div></section><section class="section"><div class="wrap split split--flip">
+  <div class="menu-list reveal"><div class="menu-item">
+      <div><h3>طقم سقالة حديد</h3><p>اليوم · يشمل التركيب</p></div>
+      <span class="price num">120 ج.م</span>
+    </div><div class="menu-item">
+      <div><h3>طقم سقالة حديد <span class="badge" style="font-size:.68rem">توفير</span></h3><p>الأسبوع · خصم 15%</p></div>
+      <span class="price num">714 ج.م</span>
+    </div><div class="menu-item">
+      <div><h3>خلاطة خرسانة</h3><p>اليوم</p></div>
+      <span class="price num">350 ج.م</span>
+    </div><div class="menu-item">
+      <div><h3>خلاطة خرسانة <span class="badge" style="font-size:.68rem">توفير</span></h3><p>الشهر</p></div>
+      <span class="price num">7,350 ج.م</span>
+    </div><div class="menu-item">
+      <div><h3>مولد كهرباء 5 كيلو</h3><p>اليوم</p></div>
+      <span class="price num">450 ج.م</span>
+    </div><div class="menu-item">
+      <div><h3>دكاك أرضيات</h3><p>اليوم</p></div>
+      <span class="price num">300 ج.م</span>
+    </div></div>
+  <a class="btn btn-primary" href="menu.html" style="margin-block-start:24px">شوف كل المعدات</a>
+</div></section><section class="section"><div class="wrap split ">
   <div class="reveal">
-    <span class="eyebrow">إزاي بتحجز</span>
-    <h2 style="margin-block:12px 14px">استشارة كاملة، مش مكالمة سريعة</h2>
-    <p class="lede">الدكتور بيفتح ملفك قبل الميعاد، والمكالمة ٢٠ دقيقة كاملة. بعدها بتوصلك وصفة إلكترونية وتقرير مكتوب، وتقدر تتابع مع نفس الدكتور ٧ أيام.</p>
-    <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>٢٠ دقيقة مع الدكتور</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>وصفة إلكترونية معتمدة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تقرير مكتوب في ملفك</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>متابعة ٧ أيام بنفس السعر</span></li></ul>
-    <a class="btn btn-ghost" href="#pricing" style="margin-block-start:22px">شوف الباقات</a>
+    <span class="eyebrow">المخزن</span>
+    <h2 style="margin-block:12px 14px">بنعدّ العدة قبل التسليم، مش بنسلمها زي ما رجعت</h2>
+    <p class="lede">كل معدة بتتفحص وبتتنضف بعد كل استلام. لو فيها عيب مش هتخرج، ولو حصل عطل أثناء الإيجار بنستبدلها في نفس اليوم من غير رسوم.</p>
+    <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>فحص وتنضيف بعد كل استلام</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>استبدال في نفس اليوم عند العطل</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تأمين مسترد بعد الاستلام</span></li></ul>
   </div>
-  <div class="split-media reveal reveal-d1"><img src="assets/hero.webp" alt="استشارة فيديو مع طبيب" width="1600" height="900" loading="lazy"></div>
-</div></section><section class="section surface-2"><div class="wrap">
+  <div class="split-media reveal reveal-d1"><img src="assets/hero.webp" alt="مخزن معدات معينك" width="1600" height="900" loading="lazy"></div>
+</div></section><section class="section section--tight"><div class="wrap"><div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--surface-2)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg></div><h3>تسليم واستلام</h3><p style="margin-block-start:6px">تسليم في الموقع خلال 24 ساعة داخل القاهرة الكبرى، والاستلام مجاني.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--surface-2)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>تأمين مسترد</h3><p style="margin-block-start:6px">تأمين يبدأ من 500 ج.م بيرجع بالكامل بعد استلام المعدة سليمة.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--surface-2)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3a5 5 0 0 0-4.6 7L3 17.4 6.6 21l7.4-7.4A5 5 0 0 0 21 9l-3 1-2-2 1-3a5 5 0 0 0-2-2Z"/></svg></div><h3>صيانة</h3><p style="margin-block-start:6px">أي عطل في التشغيل من غير سوء استخدام علينا، بنستبدل المعدة في نفس اليوم.</p></article></div></div></section><section class="section surface-2"><div class="wrap">
   <div class="kicker reveal">
   <div style="max-width:44rem">
-    <span class="eyebrow">٣ خطوات</span>
-    <h2 style="margin-block:12px 10px">من الحجز للوصفة</h2>
-    
-  </div>
-  
-</div>
-  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg);border-color:var(--line)">
-      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
-        <span class="badge">01</span><h3 style="margin:0">اختار التخصص</h3>
-      </div>
-      <p>وتشوف أقرب مواعيد متاحة وسعر الاستشارة.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg);border-color:var(--line)">
-      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
-        <span class="badge">02</span><h3 style="margin:0">ادفع واحجز</h3>
-      </div>
-      <p>الدفع أونلاين، والتأكيد بيوصلك على واتساب.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg);border-color:var(--line)">
-      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
-        <span class="badge">03</span><h3 style="margin:0">اتكلم مع الدكتور</h3>
-      </div>
-      <p>فيديو من المتصفح، وبدون تحميل برنامج.</p></article></div>
-</div></section><section class="section" id="pricing"><div class="wrap">
-  <div class="kicker reveal">
-  <div style="max-width:44rem">
-    <span class="eyebrow">الباقات</span>
-    <h2 style="margin-block:12px 10px">أسعار واضحة قبل الحجز</h2>
-    <p class="lede">السعر بيشمل الاستشارة والوصفة والتقرير والمتابعة ٧ أيام.</p>
-  </div>
-  
-</div>
-  <div class="grid g3"><article class="card reveal reveal-d1" style=";display:flex;flex-direction:column">
-      <h3>استشارة واحدة</h3>
-      <p style="margin-block-start:6px">٢٠ دقيقة</p>
-      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">150</b>
-        <span class="small">ج.م</span></div>
-      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>استشارة فيديو ٢٠ دقيقة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>وصفة إلكترونية</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تقرير مكتوب</span></li></ul>
-      <a class="btn btn-ghost" href="#contact" style="margin-block-start:auto">احجز استشارة</a></article><article class="card reveal reveal-d2" style="border-color:var(--accent);box-shadow:var(--shadow-1);;display:flex;flex-direction:column">
-      <span class="badge" style="margin-block-end:10px">الأكثر طلباً</span><h3>متابعة شهرية</h3>
-      <p style="margin-block-start:6px">٣ استشارات</p>
-      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">380</b>
-        <span class="small">ج.م / شهر</span></div>
-      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>٣ استشارات في الشهر</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>نفس الدكتور</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>متابعة على واتساب</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>خصم على التحاليل</span></li></ul>
-      <a class="btn btn-primary" href="#contact" style="margin-block-start:auto">اشترك</a></article><article class="card reveal reveal-d3" style=";display:flex;flex-direction:column">
-      <h3>باقة عائلية</h3>
-      <p style="margin-block-start:6px">٥ أفراد</p>
-      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">700</b>
-        <span class="small">ج.م / شهر</span></div>
-      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>٥ أفراد في نفس الباقة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>كل التخصصات</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>أولوية في المواعيد</span></li></ul>
-      <a class="btn btn-ghost" href="#contact" style="margin-block-start:auto">اشترك للعيلة</a></article></div>
-  <p class="small" style="margin-block-start:16px">الاستشارة لا تشمل تكلفة التحاليل أو الأدوية. الحالات الطارئة لازم تروح أقرب طوارئ.</p>
-</div></section><section class="section surface-2"><div class="wrap">
-  <div class="kicker reveal">
-  <div style="max-width:44rem">
-    <span class="eyebrow">تجارب</span>
-    <h2 style="margin-block:12px 10px">ناس حجزت وارتاحت</h2>
+    <span class="eyebrow">عملاء</span>
+    <h2 style="margin-block:12px 10px">مقاولين وورش بيأجروا مننا</h2>
     
   </div>
   
 </div>
   <div class="grid g2"><blockquote class="quote reveal">
-  <p>"حجزت لأمي الساعة ١٠ الصبح واتكلمت ١٢. الدكتور كان فاهم ملفها ومتابع. وفّرت يوم كامل في العيادة."</p>
-  <footer><span class="avatar">ر</span><span><b style="color:var(--ink);display:block">ريم عبد الحميد</b>الجيزة</span></footer>
+  <p>"أجرت سقالات لمشروع 3 أدوار، وصلوا في نفس اليوم وفكوها بعد الأسبوع. مفيش أي مشكلة."</p>
+  <footer><span class="avatar">م</span><span><b style="color:var(--ink);display:block">محمود عبد اللطيف</b>مقاول — مدينة نصر</span></footer>
 </blockquote><blockquote class="quote reveal">
-  <p>"كنت خايف أونلاين يكون كلام عام، بس الدكتور طلب تحاليل وشرح النتيجة بالتفصيل."</p>
-  <footer><span class="avatar">أ</span><span><b style="color:var(--ink);display:block">أحمد يوسف</b>القاهرة</span></footer>
+  <p>"المولد قطع في نص الشغل، جابوا واحد تاني في ساعتين من غير ما ياخدوا فلوس زيادة."</p>
+  <footer><span class="avatar">ش</span><span><b style="color:var(--ink);display:block">شادي فؤاد</b>ورشة — العبور</span></footer>
 </blockquote></div>
-</div></section><section class="section" id="faq"><div class="wrap" style="max-width:900px">
-  <div class="kicker reveal">
-  <div style="max-width:44rem">
-    <span class="eyebrow">أسئلة</span>
-    <h2 style="margin-block:12px 10px">أسئلة مهمة</h2>
-    
+</div></section><section class="section" id="contact"><div class="wrap split">
+  <div class="reveal">
+    <span class="eyebrow">حجز</span>
+    <h2 style="margin-block:12px 14px">احجز معدة لميعادك</h2>
+    <p class="lede">حدد المعدة والمدة، وهنرد عليك بالسعر النهائي والتأمين وموعد التسليم.</p>
+    <ul class="checklist" style="margin-block-start:22px">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><span>0100 112 2334</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>12 شارع المطار، مدينة نصر، القاهرة</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>السبت – الخميس، 8 ص – 6 م</span></li>
+    </ul>
   </div>
-  
-</div>
-  <div class="accordion reveal"><div class="acc-item" data-open="false">
-      <button class="acc-btn" aria-expanded="false"><span>الاستشارة تنفع لأي حالة؟</span><i>+</i></button>
-      <div class="acc-panel">لا. الحالات الطارئة (ألم صدر، إصابات، نزيف) لازم تروح طوارئ فوراً. كذلك الحالات اللي محتاجة فحص سريري بنقولك تروح عيادة.</div>
-    </div><div class="acc-item" data-open="false">
-      <button class="acc-btn" aria-expanded="false"><span>الوصفة معتمدة؟</span><i>+</i></button>
-      <div class="acc-panel">أيوه، الأطباء معتمدون من نقابة الأطباء، والوصفة بتطلع باسم الدكتور ورقم ترخيصه.</div>
-    </div><div class="acc-item" data-open="false">
-      <button class="acc-btn" aria-expanded="false"><span>أقدر أتابع مع نفس الدكتور؟</span><i>+</i></button>
-      <div class="acc-panel">أيوه، لمدة ٧ أيام بعد الاستشارة بدون رسوم إضافية، وبعدها بتحجز استشارة متابعة بسعر مخفض.</div>
-    </div><div class="acc-item" data-open="false">
-      <button class="acc-btn" aria-expanded="false"><span>الدفع إزاي؟</span><i>+</i></button>
-      <div class="acc-panel">بطاقة أو محفظة إلكترونية أو فوري. الحجز بيتأكد بعد الدفع.</div>
-    </div></div>
+  <form class="card reveal reveal-d1" style="display:grid;gap:14px" onsubmit="event.preventDefault();this.querySelector('.form-note').hidden=false">
+    <div class="field"><label for="b-name">الاسم</label><input id="b-name" required placeholder="اسمك بالكامل"></div>
+    <div class="field"><label for="b-phone">الموبايل</label><input id="b-phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+    <div class="field"><label for="b-item">المعدة</label><select id="b-item"><option>سقالات</option><option>خلاطة خرسانة</option><option>مولد كهرباء</option><option>دكاك أرضيات</option><option>معدة تانية</option></select></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div class="field"><label for="b-from">من تاريخ</label><input id="b-from" type="date"></div>
+      <div class="field"><label for="b-days">المدة (يوم)</label><input id="b-days" type="number" min="1" value="7"></div>
+    </div>
+    <div class="field"><label for="b-note">ملاحظات</label><input id="b-note" placeholder="عنوان الموقع أو أي تفاصيل"></div>
+    <button class="btn btn-primary" type="submit">ابعت طلب الحجز</button>
+    <p class="form-note small" hidden style="color:var(--accent)">تم استلام الطلب — هنكلمك بالسعر النهائي والتأمين.</p>
+  </form>
 </div></section><section class="section section--tight"><div class="wrap">
   <div class="cta-band reveal">
     <div>
-      <h2>محتاج تكلم دكتور النهاردة؟</h2>
-      <p style="margin-block-start:10px;opacity:.88;max-width:40ch">المواعيد مفتوحة لحد ١١ بالليل، وفيه مواعيد في نفس اليوم.</p>
+      <h2>محتاج معدة الشهر ده؟</h2>
+      <p style="margin-block-start:10px;opacity:.88;max-width:40ch">ابعت نوع المعدة والمدة، وهنبعتلك عرض سعر بالتأمين وموعد التسليم.</p>
     </div>
     <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a class="btn btn-primary" href="#contact">اطلب عرض سعر</a>
+      <a class="btn btn-primary" href="#contact">احجز معدات</a>
     </div>
   </div>
 </div></section><footer class="foot">
@@ -179,11 +179,11 @@
     <div class="foot-grid">
       <div>
         <a class="brand" href="index.html" style="margin-block-end:14px">
-          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg></span><span>معينك<small>Mu3eenak</small></span>
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span><span>معينك<small>Mu3eenak Equipment Rental</small></span>
         </a>
-        <p class="small" style="max-width:34ch">معينك — استشارات طبية أونلاين بالفيديو مع أطباء معتمدين، ووصفة إلكترونية ومتابعة.</p>
+        <p class="small" style="max-width:34ch">معينك — تأجير معدات بناء وورش: سقالات، خلاطات، مولدات ودكاكات، بتسليم في الموقع.</p>
         <p class="small" style="margin-block-start:14px">0100 112 2334</p>
-        <p class="small">٥ شارع مصدق، الدقي، الجيزة</p>
+        <p class="small">12 شارع المطار، مدينة نصر، القاهرة</p>
       </div>
       <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
     </div>

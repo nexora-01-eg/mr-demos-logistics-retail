@@ -1,28 +1,240 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Warshety - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديموهات اللوجستيات والتجارة — 20 ديمو</title>
+<meta name="description" content="ديموهات اللوجستيات والتجارة — 20 ديمو موقع كامل، كل واحد بهوية بصرية ومحتوى خاص بمجاله.">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#6b728022;color:#6b7280;border:1px solid #6b728044;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#0B0C0E;color:#F2F2EF;font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,sans-serif;
+  line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin-inline:auto;padding:0 clamp(16px,4vw,32px)}
+header.top{padding-block:clamp(28px,5vw,56px) clamp(18px,3vw,28px);border-bottom:1px solid rgba(242,242,239,.12)}
+.kicker{font-size:12px;letter-spacing:.1em;color:#8B8F96}
+h1{font-size:clamp(1.5rem,1.1rem+1.8vw,2.3rem);line-height:1.2;margin:10px 0 8px;font-weight:700}
+.sub{color:#A9ADB4;font-size:.95rem;max-width:60ch;margin:0}
+.count{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:.85rem;color:#A9ADB4}
+.count b{color:#F2F2EF;font-variant-numeric:tabular-nums}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:20px}
+input[type=search]{font:inherit;font-size:.92rem;padding:11px 14px;border-radius:10px;
+  border:1px solid rgba(242,242,239,.18);background:#14161A;color:#F2F2EF;min-width:min(320px,100%);min-height:44px}
+input[type=search]:focus{outline:2px solid #7FE3C4;outline-offset:2px}
+.hint{font-size:.8rem;color:#7F848C}
+main{padding-block:clamp(22px,4vw,40px) 60px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,22px)}
+.card{background:#14161A;border:1px solid rgba(242,242,239,.1);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);border-color:rgba(127,227,196,.5)}
+.thumb{aspect-ratio:16/10;overflow:hidden;background:#1B1E23}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.03)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h2{font-size:1rem;margin:0;font-weight:600}
+.body p{margin:0;font-size:.84rem;color:#A9ADB4;line-height:1.65}
+.meta{margin-top:auto;padding-top:10px;font-size:.76rem;color:#7F848C;display:flex;justify-content:space-between;gap:10px}
+.empty{padding:40px 0;color:#A9ADB4;display:none}
+footer{border-top:1px solid rgba(242,242,239,.12);padding-block:22px;font-size:.8rem;color:#7F848C}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="hero">
-<div class="badge">ورشة</div>
-<h1>Warshety</h1>
-<p>ورشتي إدارة ورشة ومخزون</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
+<header class="top"><div class="wrap">
+  <div class="kicker">NEXORA · DEMOS</div>
+  <h1>ديموهات اللوجستيات والتجارة</h1>
+  <p class="sub">مواقع كاملة لشركات الشحن والتوصيل والمتاجر والخدمات</p>
+  <div class="count"><span>عدد الديموهات:</span><b>20</b><span>— كل واحد موقع كامل، عربي RTL، وبيشتغل على الموبايل.</span></div>
+  <div class="tools">
+    <input type="search" placeholder="دوّر باسم المشروع أو المجال" aria-label="بحث في الديموهات" data-search>
+    <span class="hint">ظاهر: <b data-shown>20</b> من 20</span>
+  </div>
+</div></header>
+<main><div class="wrap">
+  <div class="grid">
+    <a class="card" href="MR109%20-%20Wasalha%20Logistics%20Dashboard/">
+      <div class="thumb"><img src="MR109%20-%20Wasalha%20Logistics%20Dashboard/assets/hero.webp" alt="وصلها" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>وصلها</h2>
+        <p>لوحة تحكم الشحن والتتبع</p>
+        <div class="meta"><span>MR109</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR11%20-%20Athasy%20Furniture%20Store/">
+      <div class="thumb"><img src="MR11%20-%20Athasy%20Furniture%20Store/assets/hero.webp" alt="أثاثي" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>أثاثي</h2>
+        <p>أثاث بيتك بتصميم يفضل معاك</p>
+        <div class="meta"><span>MR11</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR17%20-%20Car%20Rental%20Os/">
+      <div class="thumb"><img src="MR17%20-%20Car%20Rental%20Os/assets/hero.webp" alt="كار رنتال" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>كار رنتال</h2>
+        <p>أجّر عربية بحساب واضح</p>
+        <div class="meta"><span>MR17</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR22%20-%20Daqeeqa%20Quickcommerce%20App/">
+      <div class="thumb"><img src="MR22%20-%20Daqeeqa%20Quickcommerce%20App/assets/hero.webp" alt="دقيقة" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>دقيقة</h2>
+        <p>طلباتك توصلك في دقايق</p>
+        <div class="meta"><span>MR22</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR24%20-%20Delivery%20Os%20Presentation/">
+      <div class="thumb"><img src="MR24%20-%20Delivery%20Os%20Presentation/assets/hero.webp" alt="دليفري أو إس" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>دليفري أو إس</h2>
+        <p>نظام تشغيل شركات التوصيل</p>
+        <div class="meta"><span>MR24</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR25%20-%20Delivery%20System/">
+      <div class="thumb"><img src="MR25%20-%20Delivery%20System/assets/hero.webp" alt="دليفري سيستم" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>دليفري سيستم</h2>
+        <p>إدارة وتقارير التشغيل</p>
+        <div class="meta"><span>MR25</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR33%20-%20Falcon%20Ems%20Dispatch/">
+      <div class="thumb"><img src="MR33%20-%20Falcon%20Ems%20Dispatch/assets/hero.webp" alt="فالكون" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>فالكون</h2>
+        <p>خدمات إسعاف وطوارئ</p>
+        <div class="meta"><span>MR33</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR39%20-%20Grocery%20Pos/">
+      <div class="thumb"><img src="MR39%20-%20Grocery%20Pos/assets/hero.webp" alt="جروسي بوز" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>جروسي بوز</h2>
+        <p>نقطة بيع للسوبرماركت</p>
+        <div class="meta"><span>MR39</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR54%20-%20Matbaa%20Pro/">
+      <div class="thumb"><img src="MR54%20-%20Matbaa%20Pro/assets/hero.webp" alt="مطبعة برو" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>مطبعة برو</h2>
+        <p>طباعة وتغليف وهوية</p>
+        <div class="meta"><span>MR54</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR62%20-%20Mobile%20Repair%20Os/">
+      <div class="thumb"><img src="MR62%20-%20Mobile%20Repair%20Os/assets/hero.webp" alt="موبايل ريبر" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>موبايل ريبر</h2>
+        <p>إدارة ورشة صيانة الموبايلات</p>
+        <div class="meta"><span>MR62</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR64%20-%20Motor%20Garage%20App/">
+      <div class="thumb"><img src="MR64%20-%20Motor%20Garage%20App/assets/hero.webp" alt="موتور جاراج" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>موتور جاراج</h2>
+        <p>ورشة صيانة وإصلاح</p>
+        <div class="meta"><span>MR64</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR65%20-%20Mu3eenak%20Equipment%20Rental/">
+      <div class="thumb"><img src="MR65%20-%20Mu3eenak%20Equipment%20Rental/assets/hero.webp" alt="معينك" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>معينك</h2>
+        <p>تأجير معدات للورش والمواقع</p>
+        <div class="meta"><span>MR65</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR71%20-%20Naklety%20Moving%20Logistics/">
+      <div class="thumb"><img src="MR71%20-%20Naklety%20Moving%20Logistics/assets/hero.webp" alt="نقلتي" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>نقلتي</h2>
+        <p>نقل أثاث وتغليف</p>
+        <div class="meta"><span>MR71</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR72%20-%20Naqel%20Logistics/">
+      <div class="thumb"><img src="MR72%20-%20Naqel%20Logistics/assets/hero.webp" alt="ناقل" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>ناقل</h2>
+        <p>شحن وتوزيع ولوجستيات</p>
+        <div class="meta"><span>MR72</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR73%20-%20Naql%20Express/">
+      <div class="thumb"><img src="MR73%20-%20Naql%20Express/assets/hero.webp" alt="نقل إكسبرس" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>نقل إكسبرس</h2>
+        <p>شحن سريع وموثوق</p>
+        <div class="meta"><span>MR73</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR79%20-%20Print%20Shop%20Os/">
+      <div class="thumb"><img src="MR79%20-%20Print%20Shop%20Os/assets/hero.webp" alt="برنت شوب" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>برنت شوب</h2>
+        <p>إدارة طلبات المطبعة</p>
+        <div class="meta"><span>MR79</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR9%20-%20Arabeytak%20Car%20Marketplace/">
+      <div class="thumb"><img src="MR9%20-%20Arabeytak%20Car%20Marketplace/assets/hero.webp" alt="عربيتك" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>عربيتك</h2>
+        <p>سوق سيارات مستعملة موثقة</p>
+        <div class="meta"><span>MR9</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR90%20-%20Sanay3i%20Home%20Services%20App/">
+      <div class="thumb"><img src="MR90%20-%20Sanay3i%20Home%20Services%20App/assets/hero.webp" alt="صنايعي" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>صنايعي</h2>
+        <p>خدمات منزلية وصيانة</p>
+        <div class="meta"><span>MR90</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR96%20-%20Supermart/">
+      <div class="thumb"><img src="MR96%20-%20Supermart/assets/hero.webp" alt="سوبرمارت" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>سوبرمارت</h2>
+        <p>بقالة ومنتجات البيت</p>
+        <div class="meta"><span>MR96</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+    <a class="card" href="MR98%20-%20Tashteeb%20Contractor%20App/">
+      <div class="thumb"><img src="MR98%20-%20Tashteeb%20Contractor%20App/assets/hero.webp" alt="تشطيب" loading="lazy" width="640" height="400"></div>
+      <div class="body">
+        <h2>تشطيب</h2>
+        <p>مقاولات وتشطيبات</p>
+        <div class="meta"><span>MR98</span><span>افتح الديمو ↗</span></div>
+      </div>
+    </a>
+  </div>
+  <p class="empty" data-empty>مفيش نتائج مطابقة.</p>
+</div></main>
+<footer><div class="wrap">ديموهات اللوجستيات والتجارة — 20 ديمو · كل الصفحات على GitHub Pages من فرع main.</div></footer>
+<script>
+document.querySelectorAll('[data-search]').forEach(function(inp){
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+  inp.addEventListener('input',function(){
+    var q=inp.value.trim().toLowerCase(), shown=0;
+    cards.forEach(function(c){
+      var hit=!q||c.textContent.toLowerCase().indexOf(q)>-1;
+      c.style.display=hit?'':'none'; if(hit)shown++;
+    });
+    document.querySelector('[data-empty]').style.display=shown?'none':'block';
+    document.querySelector('[data-shown]').textContent=shown;
+  });
+});
+</script>
 </body>
 </html>
