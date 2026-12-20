@@ -298,8 +298,8 @@ tbody tr:hover{background:var(--surface-2)}
 .car-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card,16px);overflow:hidden}
 .car-card .ph{aspect-ratio:16/10;background:var(--surface-2);overflow:hidden;position:relative}
 .car-card .ph img{width:100%;height:100%;object-fit:cover}
-.car-meta{display:flex;gap:10px;flex-wrap:wrap;font-size:.8rem;color:var(--ink-3);margin-block:6px 10px}
-.car-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-block-start:14px;
+.car-meta{display:flex;gap:6px 10px;flex-wrap:wrap;font-size:.8rem;line-height:1.8;color:var(--ink-3);margin-block:4px 12px}
+.car-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-block-start:6px;
   padding-block-start:12px;border-top:1px solid var(--line)}
 
 /* ---------- deck ---------- */
