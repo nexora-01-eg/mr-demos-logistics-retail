@@ -1,28 +1,302 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arabeytak Car - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#ef444422;color:#ef4444;border:1px solid #ef444444;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عربيتك — سوق سيارات مستعملة موثقة</title>
+<meta name="description" content="عربيتك: سوق سيارات مستعملة بفحص ١٢٠ نقطة، وتاريخ حوادث، وسعر عادل مبني على السوق.">
+<meta name="theme-color" content="#101112">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex Pro:wght@400;600;700&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">سيارات</div>
-<h1>Arabeytak Car</h1>
-<p>سوق سيارات شراء وبيع</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-3l2-5h12l2 5v3"/><path d="M2 16h20v3h-3v-3H5v3H2z"/><circle cx="7" cy="13" r="1.2"/><circle cx="17" cy="13" r="1.2"/></svg></span>
+      <span>عربيتك<small>Arabeytak</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#cars">العربيات</a><a href="#contact">بيع عربيتك</a><a href="#trust">إزاي بنفحص</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">بيع عربيتك</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">الرئيسية</a><a href="#cars">العربيات</a><a href="#contact">بيع عربيتك</a><a href="#trust">إزاي بنفحص</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">بيع عربيتك</a>
+  </div>
+</div><section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">سوق سيارات موثق</span>
+      <h1>اشتري عربية وانت عارف تاريخها كامل</h1>
+      <p class="lede">كل عربية بتتفحص ١٢٠ نقطة، وبيطلعها تقرير حوادث وعداد، وسعر عادل مبني على مبيعات السوق.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#cars">اتفرج على العربيات</a><a class="btn btn-ghost" href="#contact">بيع عربيتك</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg> <b>فحص ١٢٠ نقطة</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg> <b>تقرير حوادث</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/><path d="M3 7V6a2 2 0 0 1 2-2h11"/><circle cx="16.5" cy="13" r="1.2"/></svg> <b>سعر عادل</b></span></div>
+    </div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="عربيات مركونة في ساحة بيع عند الغروب" width="1600" height="900" fetchpriority="high">
+      <div class="float-card" style="inset-block-end:18px;inset-inline-start:18px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg><div><b>فحص ١٢٠ نقطة</b><br><span class="small">تقرير مكتوب قبل المعاينة</span></div></div>
+    </div>
+  </div>
+</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">١٬٤٠٠</b><span>عربية معروضة</span></div><div class="stat"><b class="num">١٢٠</b><span>نقطة فحص</span></div><div class="stat"><b class="num">٧ أيام</b><span>ضمان استرجاع</span></div><div class="stat"><b class="num">٣.٨</b><span>يوم متوسط البيع</span></div></div></div></section><section class="section" id="cars" style="padding-block-start:0"><div class="wrap">
+  <div class="filters reveal" role="search"><div class="field"><label for="f0">الماركة</label><select id="f0"><option>كل الماركات</option><option>تويوتا</option><option>هيونداي</option><option>كيا</option><option>نيسان</option><option>شيفروليه</option></select></div><div class="field"><label for="f1">السعر</label><select id="f1"><option>أي سعر</option><option>حتى ٥٠٠ ألف</option><option>٥٠٠ – ٨٠٠ ألف</option><option>٨٠٠ ألف – ١.٢ مليون</option><option>أكثر من ١.٢ مليون</option></select></div><div class="field"><label for="f2">سنة الصنع</label><select id="f2"><option>أي سنة</option><option>٢٠٢٣+</option><option>٢٠٢٠ – ٢٠٢٢</option><option>٢٠١٧ – ٢٠١٩</option><option>قبل ٢٠١٧</option></select></div><div class="field"><label for="f3">ناقل الحركة</label><select id="f3"><option>الكل</option><option>أوتوماتيك</option><option>مانيوال</option></select></div>
+    <div style="grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+      <button class="btn btn-primary" type="button" style="min-height:44px">اعرض النتائج</button>
+      <button class="btn btn-quiet" type="button">مسح الفلاتر</button>
+      <span class="small" style="margin-inline-start:auto">٢١٤ عربية مطابقة لبحثك</span>
+    </div>
+  </div>
+  <div class="grid g3" style="margin-block-start:22px"><article class="car-card reveal reveal-d1" data-cat="sedan">
+      <div class="ph"><img src="assets/c1.webp" alt="سيدان بيضاء" width="1600" height="900" loading="lazy">
+        <span class="tag" style="position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--surface)">فحص كامل</span></div>
+      <div style="padding:16px 18px 18px">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
+          <h3 style="font-family:var(--font-body);font-size:1.02rem">تويوتا كورولا ٢٠٢١</h3>
+          <span class="badge badge--neutral">٢٠٢١</span>
+        </div>
+        <div class="car-meta"><span>٦٤٬٠٠٠ كم</span><span>أوتوماتيك</span><span>بنزين</span><span>القاهرة</span></div>
+        <div class="car-foot">
+          <div><b class="num" style="font-size:1.15rem">985,000</b> <span class="small">ج.م</span></div>
+          <a class="btn btn-ghost" href="listing.html" style="min-height:38px;padding:.5em 1em;font-size:.85rem">التفاصيل</a>
+        </div>
+      </div>
+    </article><article class="car-card reveal reveal-d2" data-cat="suv">
+      <div class="ph"><img src="assets/c2.webp" alt="SUV رمادية" width="1600" height="900" loading="lazy">
+        <span class="tag" style="position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--surface)">بدون حوادث</span></div>
+      <div style="padding:16px 18px 18px">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
+          <h3 style="font-family:var(--font-body);font-size:1.02rem">هيونداي توسان ٢٠٢٢</h3>
+          <span class="badge badge--neutral">٢٠٢٢</span>
+        </div>
+        <div class="car-meta"><span>٤١٬٠٠٠ كم</span><span>أوتوماتيك</span><span>بنزين</span><span>الجيزة</span></div>
+        <div class="car-foot">
+          <div><b class="num" style="font-size:1.15rem">1,540,000</b> <span class="small">ج.م</span></div>
+          <a class="btn btn-ghost" href="listing.html" style="min-height:38px;padding:.5em 1em;font-size:.85rem">التفاصيل</a>
+        </div>
+      </div>
+    </article><article class="car-card reveal reveal-d3" data-cat="hatch">
+      <div class="ph"><img src="assets/c3.webp" alt="هاتشباك فضية" width="1600" height="900" loading="lazy">
+        <span class="tag" style="position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--surface)">أول يد</span></div>
+      <div style="padding:16px 18px 18px">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
+          <h3 style="font-family:var(--font-body);font-size:1.02rem">كيا بيكانتو ٢٠٢٠</h3>
+          <span class="badge badge--neutral">٢٠٢٠</span>
+        </div>
+        <div class="car-meta"><span>٧٨٬٥٠٠ كم</span><span>أوتوماتيك</span><span>بنزين</span><span>الإسكندرية</span></div>
+        <div class="car-foot">
+          <div><b class="num" style="font-size:1.15rem">520,000</b> <span class="small">ج.م</span></div>
+          <a class="btn btn-ghost" href="listing.html" style="min-height:38px;padding:.5em 1em;font-size:.85rem">التفاصيل</a>
+        </div>
+      </div>
+    </article><article class="car-card reveal reveal-d4" data-cat="sedan">
+      <div class="ph"><img src="assets/c4.webp" alt="سيدان سوداء" width="1600" height="900" loading="lazy">
+        <span class="tag" style="position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--surface)">فحص كامل</span></div>
+      <div style="padding:16px 18px 18px">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
+          <h3 style="font-family:var(--font-body);font-size:1.02rem">مرسيدس C180 ٢٠١٩</h3>
+          <span class="badge badge--neutral">٢٠١٩</span>
+        </div>
+        <div class="car-meta"><span>٩٢٬٠٠٠ كم</span><span>أوتوماتيك</span><span>بنزين</span><span>القاهرة</span></div>
+        <div class="car-foot">
+          <div><b class="num" style="font-size:1.15rem">2,250,000</b> <span class="small">ج.م</span></div>
+          <a class="btn btn-ghost" href="listing.html" style="min-height:38px;padding:.5em 1em;font-size:.85rem">التفاصيل</a>
+        </div>
+      </div>
+    </article><article class="car-card reveal reveal-d5" data-cat="suv">
+      <div class="ph"><img src="assets/c5.webp" alt="كروس أوفر حمراء" width="1600" height="900" loading="lazy">
+        <span class="tag" style="position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--surface)">ضمان</span></div>
+      <div style="padding:16px 18px 18px">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
+          <h3 style="font-family:var(--font-body);font-size:1.02rem">شيفروليه جرووف ٢٠٢٣</h3>
+          <span class="badge badge--neutral">٢٠٢٣</span>
+        </div>
+        <div class="car-meta"><span>١٨٬٠٠٠ كم</span><span>أوتوماتيك</span><span>بنزين</span><span>القاهرة الجديدة</span></div>
+        <div class="car-foot">
+          <div><b class="num" style="font-size:1.15rem">1,180,000</b> <span class="small">ج.م</span></div>
+          <a class="btn btn-ghost" href="listing.html" style="min-height:38px;padding:.5em 1em;font-size:.85rem">التفاصيل</a>
+        </div>
+      </div>
+    </article><article class="car-card reveal reveal-d6" data-cat="pickup">
+      <div class="ph"><img src="assets/c6.webp" alt="بيك أب بيضاء" width="1600" height="900" loading="lazy">
+        <span class="tag" style="position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--surface)">فحص كامل</span></div>
+      <div style="padding:16px 18px 18px">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
+          <h3 style="font-family:var(--font-body);font-size:1.02rem">تويوتا هايلكس ٢٠٢٠</h3>
+          <span class="badge badge--neutral">٢٠٢٠</span>
+        </div>
+        <div class="car-meta"><span>١١٢٬٠٠٠ كم</span><span>مانيوال</span><span>ديزل</span><span>المنوفية</span></div>
+        <div class="car-foot">
+          <div><b class="num" style="font-size:1.15rem">1,320,000</b> <span class="small">ج.م</span></div>
+          <a class="btn btn-ghost" href="listing.html" style="min-height:38px;padding:.5em 1em;font-size:.85rem">التفاصيل</a>
+        </div>
+      </div>
+    </article></div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">إزاي بتشتغل</span>
+    <h2 style="margin-block:12px 10px">٣ خطوات وعربية في إيدك</h2>
+    
+  </div>
+  
 </div>
-</body>
+  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></div><h3>اختار</h3><p style="margin-block-start:8px">فلتر بالسعر والماركة والسنة، وشوف تقرير الفحص قبل المعاينة.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></div><h3>اتأكد</h3><p style="margin-block-start:8px">معاينة في مركز فحص تابع لنا، وتقرير مكتوب.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>استلم</h3><p style="margin-block-start:8px">الدفع في مكتب موثق، ونقل ملكية في نفس اليوم.</p></article></div>
+</div></section><section class="section"><div class="wrap split">
+  <div class="reveal">
+    <span class="eyebrow">إزاي بنفحص</span>
+    <h2 style="margin-block:12px 14px">الفحص مش كلمة على الورق</h2>
+    <p class="lede">كل عربية بتعدي على ١٢٠ نقطة في مركز فحص، والتقرير بيتسجل في ملف العربية ومش بيتغير بعد كده.</p>
+    <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>فحص شاسيه ودهان بأجهزة قياس</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>قراءة كمبيوتر للعداد والموتور</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تقرير حوادث من قاعدة بيانات</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>ضمان استرجاع ٧ أيام لو التقرير غلط</span></li></ul>
+  </div>
+  <div class="reveal reveal-d1">
+    <div class="grid g2">
+      <div class="card"><b class="num" style="font-family:var(--font-display);font-size:1.7rem">١٢٠</b><p class="small" style="margin-block-start:4px">نقطة فحص</p></div><div class="card"><b class="num" style="font-family:var(--font-display);font-size:1.7rem">٤٨ ساعة</b><p class="small" style="margin-block-start:4px">مدة الفحص</p></div><div class="card"><b class="num" style="font-family:var(--font-display);font-size:1.7rem">٧ أيام</b><p class="small" style="margin-block-start:4px">ضمان استرجاع</p></div>
+    </div>
+  </div>
+</div></section><section class="section section--tight"><div class="wrap">
+  <div class="cta-band reveal">
+    <div>
+      <h2>عندك عربية عايز تبيعها؟</h2>
+      <p style="margin-block-start:10px;opacity:.88;max-width:40ch">بنفحصها ونعرضها بسعر السوق، وبناخد عمولة بعد البيع بس.</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="#contact">بيع عربيتك</a>
+    </div>
+  </div>
+</div></section><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-3l2-5h12l2 5v3"/><path d="M2 16h20v3h-3v-3H5v3H2z"/><circle cx="7" cy="13" r="1.2"/><circle cx="17" cy="13" r="1.2"/></svg></span><span>عربيتك<small>Arabeytak</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">عربيتك — سوق سيارات مستعملة بفحص ١٢٠ نقطة وتقرير حوادث وسعر عادل.</p>
+        <p class="small" style="margin-block-start:14px">0100 123 4000</p>
+        <p class="small">٦٥ شارع التسعين الشمالي، القاهرة الجديدة</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> عربيتك — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

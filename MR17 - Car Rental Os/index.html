@@ -1,28 +1,302 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Car Rental OS - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#ef444422;color:#ef4444;border:1px solid #ef444444;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كار رنتال — أجّر عربية بحساب واضح</title>
+<meta name="description" content="كار رنتال: تأجير سيارات يومي وشهري في القاهرة والإسكندرية، بأسعار واضحة، تأمين شامل، وتسليم لحد بابك.">
+<meta name="theme-color" content="#F4F6FA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">سيارات</div>
-<h1>Car Rental OS</h1>
-<p>نظام تأجير سيارات</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-3l2-5h12l2 5v3"/><path d="M2 16h20v3h-3v-3H5v3H2z"/><circle cx="7" cy="13" r="1.2"/><circle cx="17" cy="13" r="1.2"/></svg></span>
+      <span>كار رنتال<small>Car Rental OS</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#pricing">العربيات</a><a href="#steps">إزاي بتشتغل</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">احجز عربية</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">الرئيسية</a><a href="#pricing">العربيات</a><a href="#steps">إزاي بتشتغل</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">احجز عربية</a>
+  </div>
+</div><section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">تأجير سيارات — القاهرة والإسكندرية</span>
+      <h1>أجّر عربية بسعر واضح، من غير مفاجآت في آخر اليوم</h1>
+      <p class="lede">يومي أو شهري، تأمين شامل، وتسليم واستلام لحد بابك. السعر اللي بتشوفه هو اللي بتدفعه.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#pricing">اعرف الأسعار</a><a class="btn btn-ghost" href="tel:+201223344556">اتصل بنا</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg> <b>تأمين شامل</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg> <b>تسليم لحد الباب</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> <b>استلام ٢٤ ساعة</b></span></div>
+    </div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="عربية سيدان بيضاء مركونة في شارع هادي بالليل" width="1600" height="900" fetchpriority="high"><div class="float-card" style="inset-block-end:18px;inset-inline-start:18px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><div><b>٤٨ عربية متاحة</b><br><span class="small">تسليم في نفس اليوم</span></div></div></div>
+  </div>
+</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">٤٨</b><span>عربية في الأسطول</span></div><div class="stat"><b class="num">٢٤/٧</b><span>دعم على الطريق</span></div><div class="stat"><b class="num">٩٦٪</b><span>حجوزات بتتسلم في الميعاد</span></div><div class="stat"><b class="num">٣ دقايق</b><span>متوسط تأكيد الحجز</span></div></div></div></section><section class="section surface-2" id="features"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">ليه كار رنتال</span>
+    <h2 style="margin-block:12px 10px">إيجار بدون بنود مخفية</h2>
+    <p class="lede">كل عربية بتتسلم بحالة موثقة بالصور، وبتتسلم بنفس الطريقة. مفيش رسوم بتظهر بعدين.</p>
+  </div>
+  
 </div>
-</body>
+  <div class="grid" style="grid-template-columns:1.25fr .75fr">
+    <article class="card reveal" style="grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+      <div>
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg></div>
+        <h3>سعر واحد شامل</h3>
+        <p style="margin-block-start:8px">التأمين والصيانة والمسافة غير محدودة داخل القاهرة الكبرى — داخل السعر، مفيش إضافات.</p>
+      </div>
+      <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تأمين شامل ضد الغير</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>مسافة غير محدودة داخل القاهرة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>استبدال عربية في نفس اليوم لو حصل عطل</span></li></ul>
+    </article>
+    <article class="card reveal reveal-d1">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></div><h3>حالة موثقة</h3><p style="margin-block-start:8px">صور وفيديو للعربية قبل التسليم، بتوصل على واتساب.</p></article><article class="card reveal reveal-d2">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg></div><h3>دعم على الطريق</h3><p style="margin-block-start:8px">خط ساخن ٢٤ ساعة، ومهندس على الطريق خلال ٤٥ دقيقة.</p></article>
+  </div>
+</div></section><section class="section"><div class="wrap split ">
+  <div class="reveal">
+    <span class="eyebrow">الأسطول</span>
+    <h2 style="margin-block:12px 14px">من الاقتصادي للعائلي — كله بحالة واحدة</h2>
+    <p class="lede">بنشتري عربياتنا مستعملة بحالة ممتازة وبنعمل لها صيانة كل ٥٠٠٠ كم في ورشة واحدة. مفيش عربية بتخرج للعميل قبل ما تتفحص.</p>
+    <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>سيدان اقتصادي من ٤٥٠ ج.م/يوم</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>SUV عائلي من ٩٥٠ ج.م/يوم</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تأجير شهري بخصم يصل لـ٢٥٪</span></li></ul>
+    <a class="btn btn-ghost" href="#pricing" style="margin-block-start:22px">شوف كل الفئات</a>
+  </div>
+  <div class="split-media reveal reveal-d1"><img src="assets/hero.webp" alt="أسطول سيارات في الجراج" width="1600" height="900" loading="lazy"></div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">إزاي بتحجز</span>
+    <h2 style="margin-block:12px 10px">٣ خطوات وعربية عند بابك</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg);border-color:var(--line)">
+      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
+        <span class="badge">01</span><h3 style="margin:0">اختار الفئة</h3>
+      </div>
+      <p>حدد التاريخ والفئة، والسعر بيظهر فوراً بدون تسجيل.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg);border-color:var(--line)">
+      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
+        <span class="badge">02</span><h3 style="margin:0">ابعت الورق</h3>
+      </div>
+      <p>صورة الرخصة والبطاقة، والتأكيد بيوصلك في ١٠ دقايق.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg);border-color:var(--line)">
+      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
+        <span class="badge">03</span><h3 style="margin:0">استلم</h3>
+      </div>
+      <p>بنسلّم لحد بابك، وبنتصور الحالة معاك قبل ما تتحرك.</p></article></div>
+</div></section><section class="section" id="pricing"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">الأسعار</span>
+    <h2 style="margin-block:12px 10px">أسعار اليوم — شاملة التأمين</h2>
+    <p class="lede">الأسعار للقاهرة الكبرى. الإسكندرية والساحل بيضاف عليها رسوم توصيل واضحة.</p>
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card reveal reveal-d1" style=";display:flex;flex-direction:column">
+      <h3>اقتصادي</h3>
+      <p style="margin-block-start:6px">سيدان ٤ أو ٥ راكب</p>
+      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">450</b>
+        <span class="small">ج.م / يوم</span></div>
+      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تأمين شامل</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>٣٠٠ كم/يوم</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تسليم في القاهرة</span></li></ul>
+      <a class="btn btn-ghost" href="#contact" style="margin-block-start:auto">احجز اقتصادي</a></article><article class="card reveal reveal-d2" style="border-color:var(--accent);box-shadow:var(--shadow-1);;display:flex;flex-direction:column">
+      <span class="badge" style="margin-block-end:10px">الأكثر طلباً</span><h3>عائلي</h3>
+      <p style="margin-block-start:6px">SUV ٧ راكب</p>
+      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">950</b>
+        <span class="small">ج.م / يوم</span></div>
+      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تأمين شامل</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>مسافة غير محدودة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تسليم لحد الباب</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>كرسي أطفال مجاناً</span></li></ul>
+      <a class="btn btn-primary" href="#contact" style="margin-block-start:auto">احجز عائلي</a></article><article class="card reveal reveal-d3" style=";display:flex;flex-direction:column">
+      <h3>شهري</h3>
+      <p style="margin-block-start:6px">أي فئة — عقد شهر</p>
+      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">9,800</b>
+        <span class="small">ج.م / شهر</span></div>
+      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تأمين شامل</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>صيانة على حسابنا</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>استبدال عربية عند الصيانة</span></li></ul>
+      <a class="btn btn-ghost" href="#contact" style="margin-block-start:auto">اطلب عرض شهري</a></article></div>
+  <p class="small" style="margin-block-start:16px">الأسعار لا تشمل رسوم الوقود. الدفع كاش أو بطاقة أو تحويل.</p>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">تجارب</span>
+    <h2 style="margin-block:12px 10px">ناس سافرت معانا</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g2"><blockquote class="quote reveal">
+  <p>"استلمت العربية في مطار القاهرة الساعة ٢ بعد نص الليل، ومكانش في أي تعقيد. ده اللي بيفرق."</p>
+  <footer><span class="avatar">ه</span><span><b style="color:var(--ink);display:block">هالة منصور</b>رحلة عمل — ٣ أيام</span></footer>
+</blockquote><blockquote class="quote reveal">
+  <p>"الأسعار على الموقع هي اللي دفعتهم بالظبط، وده مش حاصل مع شركات تانية."</p>
+  <footer><span class="avatar">ك</span><span><b style="color:var(--ink);display:block">كريم عبد الله</b>إيجار شهري</span></footer>
+</blockquote></div>
+</div></section><section class="section" id="faq"><div class="wrap" style="max-width:900px">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">أسئلة</span>
+    <h2 style="margin-block:12px 10px">أسئلة بتتكرر</h2>
+    
+  </div>
+  
+</div>
+  <div class="accordion reveal"><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>إيه الورق المطلوب؟</span><i>+</i></button>
+      <div class="acc-panel">رخصة قيادة سارية، بطاقة رقم قومي، ومبلغ تأمين مسترد. للأجانب: جواز سفر ورخصة دولية.</div>
+    </div><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>في تأمين؟ إيه اللي بيغطيه؟</span><i>+</i></button>
+      <div class="acc-panel">تأمين شامل ضد الغير مع تحمل ٢٠٠٠ ج.م في حالة الحادث. التأمين مش بيغطي المخالفات.</div>
+    </div><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>أقدر أسلم العربية في مكان تاني؟</span><i>+</i></button>
+      <div class="acc-panel">أيوه، التسليم في مكان مختلف بيضاف عليه ١٥٠ ج.م. مطار القاهرة ٢٥٠ ج.م.</div>
+    </div><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>لو حصل عطل؟</span><i>+</i></button>
+      <div class="acc-panel">بنتحرك خلال ٤٥ دقيقة، ولو العربية مش هتشتغل بنستبدلها في نفس اليوم.</div>
+    </div></div>
+</div></section><section class="section section--tight"><div class="wrap">
+  <div class="cta-band reveal">
+    <div>
+      <h2>محتاج عربية بكرة الصبح؟</h2>
+      <p style="margin-block-start:10px;opacity:.88;max-width:40ch">الحجز بيتم في ١٠ دقايق، والتأكيد بيوصلك على واتساب.</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="#contact">اطلب عرض سعر</a>
+    </div>
+  </div>
+</div></section><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-3l2-5h12l2 5v3"/><path d="M2 16h20v3h-3v-3H5v3H2z"/><circle cx="7" cy="13" r="1.2"/><circle cx="17" cy="13" r="1.2"/></svg></span><span>كار رنتال<small>Car Rental OS</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">كار رنتال — تأجير سيارات في القاهرة والإسكندرية بتأمين شامل وتسليم لحد الباب.</p>
+        <p class="small" style="margin-block-start:14px">0122 334 4556</p>
+        <p class="small">٤٥ شارع التسعين، القاهرة الجديدة</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> كار رنتال — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

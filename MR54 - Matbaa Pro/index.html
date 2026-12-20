@@ -1,28 +1,257 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Matbaa Pro - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#6b728022;color:#6b7280;border:1px solid #6b728044;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطبعة برو — طباعة وتغليف وهوية</title>
+<meta name="description" content="مطبعة برو: طباعة أوفست ورقمية، تغليف، ولافتات، بمعاينة ألوان قبل التنفيذ وتسليم في الموعد.">
+<meta name="theme-color" content="#FBFAF7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700;800&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">مطابع</div>
-<h1>Matbaa Pro</h1>
-<p>مطبعة برو طباعة وتصميم</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6"/><path d="M5 9h14a2 2 0 0 1 2 2v6h-4v4H7v-4H3v-6a2 2 0 0 1 2-2Z"/></svg></span>
+      <span>مطبعة برو<small>Matbaa Pro</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">الأعمال</a><a href="#contact">الأسعار</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">اطلب عرض سعر</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">الأعمال</a><a href="#contact">الأسعار</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">اطلب عرض سعر</a>
+  </div>
+</div><section class="hero hero--overlay">
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">مطبعة — العتبة، القاهرة</span>
+      <h1 style="max-width:22ch">من الملف للمطبوع، بمعاينة ألوان قبل ما نطبع</h1>
+      <p class="lede">أوفست ورقمي وتغليف ولافتات. بنعمل بروفة ألوان ورقية قبل التنفيذ، والتسليم في الموعد المكتوب في العرض.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#contact">اطلب عرض سعر</a><a class="btn btn-ghost" href="#about">شوف الأعمال</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> <b>تسليم في الموعد</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg> <b>بروفة ألوان</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg> <b>تغليف وتشطيب</b></span></div>
+    </div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="ماكينة طباعة أوفست بأحبار ملونة في مطبعة" width="1600" height="900" fetchpriority="high"><div class="float-card" style="inset-block-end:20px;inset-inline-start:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6"/><path d="M5 9h14a2 2 0 0 1 2 2v6h-4v4H7v-4H3v-6a2 2 0 0 1 2-2Z"/></svg><div><b>٥٠٠ نسخة</b><br><span class="small">أقل كمية للكتالوجات</span></div></div></div>
+  </div>
+</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">٥٠٠</b><span>أقل كمية للطباعة</span></div><div class="stat"><b class="num">٤٨ ساعة</b><span>للمستعجل</span></div><div class="stat"><b class="num">٤</b><span>ألوان أوفست + بانتون</span></div><div class="stat"><b class="num">١٨</b><span>سنة في السوق</span></div></div></div></section><section class="section surface-2" id="services"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">الخدمات</span>
+    <h2 style="margin-block:12px 10px">كل حاجة مطبوعة، من الكارت للفاتورة</h2>
+    <p class="lede">بنطبع ونغلّف ونشطّب في نفس المكان، فمفيش تنقّل بين مطبعتين وتشطيب.</p>
+  </div>
+  
 </div>
-</body>
+  <div class="grid g3"><article class="card reveal reveal-d1">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6"/><path d="M5 9h14a2 2 0 0 1 2 2v6h-4v4H7v-4H3v-6a2 2 0 0 1 2-2Z"/></svg></div><h3>مطبوعات تجارية</h3><p style="margin-block-start:8px">كروت، فواتير، دفاتر، بروشورات — أوفست أو رقمي حسب الكمية.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>كروت ٣٥٠ جرام</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>دفاتر فواتير مرقمة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>بروشورات مطوية</span></li></ul></article><article class="card reveal reveal-d2">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></div><h3>تغليف وعلب</h3><p style="margin-block-start:8px">علب كرتون، أكياس ورقية، وملصقات بطباعة كاملة.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>علب مقواة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>أكياس ورق كرافت</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>ملصقات لاصقة</span></li></ul></article><article class="card reveal reveal-d3">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></div><h3>لافتات واستاندات</h3><p style="margin-block-start:8px">رول أب، فوم بورد، وفينيل للحوائط والمحلات.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>رول أب ٨٥×٢٠٠</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>فوم بورد</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>فينيل خارجي</span></li></ul></article></div>
+</div></section><section class="section"><div class="wrap split ">
+  <div class="split-media reveal"><img src="assets/hero.webp" alt="مطبوعات مطبوعة حديثاً" width="1600" height="900" loading="lazy"></div>
+  <div class="reveal reveal-d1">
+    <span class="eyebrow">الأعمال</span>
+    <h2 style="margin-block:12px 14px">شغل لمحلات ومطاعم وعيادات</h2>
+    <p class="lede">أغلب شغلنا مع محلات ومطاعم صغيرة: قوائم، أكياس، لافتات، وعلب. بنجهز الملف من أول المقاس، وبنبعت بروفة قبل الطباعة.</p>
+    <div class="grid g2" style="margin-block-start:22px">
+      <div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">١٬٢٠٠+</b><p class="small" style="margin-block-start:4px">طلب في ٢٠٢٦</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٤٨ ساعة</b><p class="small" style="margin-block-start:4px">أسرع تسليم</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٩٨٪</b><p class="small" style="margin-block-start:4px">إعادة طلب</p></div>
+    </div>
+  </div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">إزاي بنطبع</span>
+    <h2 style="margin-block:12px 10px">من الملف للاستلام</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></div><h3>ابعث الملف</h3><p style="margin-block-start:8px">PDF بمقاس جاهز، أو بنجهزه لك برسوم بسيطة.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6"/><path d="M5 9h14a2 2 0 0 1 2 2v6h-4v4H7v-4H3v-6a2 2 0 0 1 2-2Z"/></svg></div><h3>بروفة</h3><p style="margin-block-start:8px">بنبعت بروفة ألوان ورقية أو صورة رقمية للموافقة.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></div><h3>طباعة وتسليم</h3><p style="margin-block-start:8px">الطباعة والتشطيب، واستلام من العتبة أو توصيل.</p></article></div>
+</div></section><section class="section"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">التغطية</span>
+    <h2 style="margin-block:12px 10px">بنشتغل مع مين</h2>
+    <p class="lede">مطاعم، كافيهات، صيدليات، عيادات، محلات ملابس، ومعارض.</p>
+  </div>
+  
+</div>
+  <div class="pill-row reveal" style="gap:10px"><span class="chip" style="cursor:default">مطاعم</span><span class="chip" style="cursor:default">كافيهات</span><span class="chip" style="cursor:default">صيدليات</span><span class="chip" style="cursor:default">عيادات</span><span class="chip" style="cursor:default">محلات ملابس</span><span class="chip" style="cursor:default">معارض أثاث</span><span class="chip" style="cursor:default">مراكز تعليمية</span><span class="chip" style="cursor:default">شركات مقاولات</span><span class="chip" style="cursor:default">سوبرماركت</span><span class="chip" style="cursor:default">بقالات</span></div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">عملاء</span>
+    <h2 style="margin-block:12px 10px">ناس بتعيد الطلب</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g2"><blockquote class="quote reveal">
+  <p>"البروفة وفّرت علينا طباعة ٢٠٠٠ منيو غلط. الشغل طلع زي البروفة بالظبط."</p>
+  <footer><span class="avatar">أ</span><span><b style="color:var(--ink);display:block">أحمد صابر</b>مطعم — وسط البلد</span></footer>
+</blockquote><blockquote class="quote reveal">
+  <p>"أسعار واضحة والتسليم في الميعاد، وده أهم حاجة في شغل المطابع."</p>
+  <footer><span class="avatar">م</span><span><b style="color:var(--ink);display:block">منى جمال</b>صيدلية — مدينة نصر</span></footer>
+</blockquote></div>
+</div></section><section class="section" id="contact"><div class="wrap split">
+  <div class="reveal">
+    <span class="eyebrow">تواصل</span>
+    <h2 style="margin-block:12px 14px">ابعت الملف وهنرد بعرض سعر</h2>
+    <p class="lede">العرض بيوصلك في نفس يوم العمل، وبيشمل المقاس والورق والتشطيب ومدة التسليم.</p>
+    <ul class="checklist" style="margin-block-start:22px">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><span>0122 330 0445</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>١٤ شارع الجيش، العتبة، القاهرة</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>السبت – الخميس، ٩ ص – ٨ م</span></li>
+    </ul>
+  </div>
+  <form class="card reveal reveal-d1" style="display:grid;gap:14px" onsubmit="event.preventDefault();this.querySelector('.form-note').hidden=false">
+    <div class="field"><label for="f-name">الاسم</label><input id="f-name" required placeholder="اسمك بالكامل"></div>
+    <div class="field"><label for="f-phone">الموبايل</label><input id="f-phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+    <div class="field"><label for="f-type">نوع الطلب</label>
+      <select id="f-type"><option>مطبوعات تجارية</option><option>تغليف وعلب</option><option>لافتات</option><option>ملف محتاج تجهيز</option></select></div>
+    <div class="field"><label for="f-msg">تفاصيل</label><input id="f-msg" placeholder="اكتب احتياجك في سطر"></div>
+    <button class="btn btn-primary" type="submit">ابعت الطلب</button>
+    <p class="form-note small" hidden style="color:var(--accent)">تم تسجيل الطلب — هنكلمك خلال ساعات العمل.</p>
+  </form>
+</div></section><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6"/><path d="M5 9h14a2 2 0 0 1 2 2v6h-4v4H7v-4H3v-6a2 2 0 0 1 2-2Z"/></svg></span><span>مطبعة برو<small>Matbaa Pro</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">مطبعة برو — طباعة أوفست ورقمية وتغليف ولافتات في العتبة، القاهرة.</p>
+        <p class="small" style="margin-block-start:14px">0122 330 0445</p>
+        <p class="small">١٤ شارع الجيش، العتبة، القاهرة</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> مطبعة برو — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

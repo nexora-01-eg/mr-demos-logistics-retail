@@ -1,28 +1,220 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delivery OS - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#22c55e22;color:#22c55e;border:1px solid #22c55e44;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليفري أو إس — نظام تشغيل شركات التوصيل</title>
+<meta name="description" content="دليفري أو إس: عرض تقديمي لنظام تشغيل شركات التوصيل — استلام، توزيع، تتبع، تسوية مستحقات، وتقارير في منصة واحدة.">
+<meta name="theme-color" content="#0F1226">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex Pro:wght@400;600;700&family=IBM Plex Sans Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">توصيل</div>
-<h1>Delivery OS</h1>
-<p>نظام توصيل شامل</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
-</body>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span>
+      <span>دليفري أو إس<small>Delivery OS</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">العرض</a><a href="#">الوحدات</a><a href="#">الأرقام</a><a href="#">الخطة</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">احجز عرض</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">العرض</a><a href="#">الوحدات</a><a href="#">الأرقام</a><a href="#">الخطة</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">احجز عرض</a>
+  </div>
+</div><div class="wrap" style="display:flex;gap:8px;flex-wrap:wrap;padding-block:14px"><span class="chip" style="cursor:default;font-size:.78rem">المشكلة</span><span class="chip" style="cursor:default;font-size:.78rem">الحل</span><span class="chip" style="cursor:default;font-size:.78rem">الوحدات</span><span class="chip" style="cursor:default;font-size:.78rem">الأرقام</span><span class="chip" style="cursor:default;font-size:.78rem">الخطة</span><span class="chip" style="cursor:default;font-size:.78rem">التواصل</span></div><div class="deck"><section class="slide"><div class="wrap">
+  <div class="slide-no">عرض تعريفي · ٢٠٢٦</div>
+  <h1 style="max-width:26ch">نظام واحد بيشغّل شركة توصيل كاملة</h1>
+  <p class="lede" style="margin-block-start:18px">من استلام الطلب من التاجر، للتوزيع على المندوبين، للتسوية المالية آخر الشهر. دليفري أو إس بيجمع كل ده في منصة واحدة بدل ٦ أدوات و١٢ ملف إكسل.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#contact">احجز عرض ٢٠ دقيقة</a><a class="btn btn-ghost" href="#">شوف الوحدات</a></div>
+  <div class="stat-row reveal" style="margin-block-start:34px"><div class="stat"><b class="num">٦</b><span>أدوات بتستبدلها المنصة</span></div><div class="stat"><b class="num">٣٨٪</b><span>تقليل وقت التوزيع</span></div><div class="stat"><b class="num">٩٩.٩٪</b><span>وقت تشغيل خلال ٩٠ يوم</span></div><div class="stat"><b class="num">١٢</b><span>شركة توصيل بتستخدمه</span></div></div>
+</div></section><section class="slide"><div class="wrap">
+  <div class="slide-no">02</div>
+  <h2 style="max-width:30ch">شركة التوصيل بتشتغل على ٦ أنظمة مش بتتكلم مع بعض</h2>
+  <p class="lede" style="margin-block-start:14px">كل أداة بتعمل حاجة، والبيانات بتضيع بينهم. النتيجة: طلبات بتتكرر، مندوبين بيقفوا، وفلوس مش بتتحصل.</p>
+  <div class="grid g3" style="margin-block-start:26px"><div class="card card--flat" style="background:var(--bg-2)">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg></div><h3>الطلبات على واتساب</h3><p style="margin-block-start:6px">كل طلب بيتكتب بإيد، والخطأ بيتكرر ٧ مرات في اليوم.</p></div><div class="card card--flat" style="background:var(--bg-2)">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h6.5"/></svg></div><h3>التوزيع بالتليفون</h3><p style="margin-block-start:6px">مسؤول التشغيل بيوزع يدوياً، ومش عارف مين أقرب ولا مين مشغول.</p></div><div class="card card--flat" style="background:var(--bg-2)">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>التسوية في إكسل</h3><p style="margin-block-start:6px">حساب مستحقات ٤٠ مندوب بياخد ٣ أيام كل شهر.</p></div></div>
+</div></section><section class="slide"><div class="wrap">
+  <div class="slide-no">03</div>
+  <h2 style="max-width:30ch">٦ وحدات بتشتغل على نفس البيانات</h2>
+  <p class="lede" style="margin-block-start:14px">كل وحدة بتستخدم نفس الطلب ونفس المندوب ونفس التسعير — مفيش نقل بيانات ولا تطابق يدوي.</p>
+  <div class="grid g2" style="margin-block-start:26px"><div class="card">
+        <div style="display:flex;align-items:center;gap:10px;margin-block-end:8px">
+          <span class="badge">01</span><h3 style="margin:0">استلام الطلبات</h3></div>
+        <p>صفحة طلب للتاجر، وتكامل مع المتجر، وتأكيد تلقائي.</p></div><div class="card">
+        <div style="display:flex;align-items:center;gap:10px;margin-block-end:8px">
+          <span class="badge">02</span><h3 style="margin:0">التوزيع الذكي</h3></div>
+        <p>توزيع حسب القرب والحمل وساعات العمل، مع تعديل يدوي.</p></div><div class="card">
+        <div style="display:flex;align-items:center;gap:10px;margin-block-end:8px">
+          <span class="badge">03</span><h3 style="margin:0">تتبع مباشر</h3></div>
+        <p>خريطة للمندوبين وحالة كل شحنة، وإشعار للعميل عند كل مرحلة.</p></div><div class="card">
+        <div style="display:flex;align-items:center;gap:10px;margin-block-end:8px">
+          <span class="badge">04</span><h3 style="margin:0">تسوية المستحقات</h3></div>
+        <p>حساب تلقائي للعمولة والكاش المحصل، وكشف لكل مندوب.</p></div><div class="card">
+        <div style="display:flex;align-items:center;gap:10px;margin-block-end:8px">
+          <span class="badge">05</span><h3 style="margin:0">تقارير</h3></div>
+        <p>تكلفة الشحنة، معدل التسليم في الوقت، وأداء كل مندوب ومنطقة.</p></div><div class="card">
+        <div style="display:flex;align-items:center;gap:10px;margin-block-end:8px">
+          <span class="badge">06</span><h3 style="margin:0">صلاحيات</h3></div>
+        <p>كل مستخدم بيشوف اللي يخصه، وسجل تغييرات كامل.</p></div></div>
+</div></section><section class="slide"><div class="wrap">
+  <div class="slide-no">04</div>
+  <h2 style="max-width:30ch">نتائج أول ٩٠ يوم عند عميل</h2>
+  <p class="lede" style="margin-block-start:14px">شركة توصيل في القاهرة بأسطول ٤٠ مندوب و٣٥٠٠ شحنة شهرياً.</p>
+  <div class="stat-row" style="margin-block-start:26px"><div class="stat"><b class="num">٣٨٪</b><span>تقليل وقت التوزيع</span></div><div class="stat"><b class="num">٣ أيام</b><span>وفّر في تسوية المستحقات</span></div><div class="stat"><b class="num">٩١٪</b><span>تسليم في الوقت</span></div><div class="stat"><b class="num">٤.٢</b><span>دقايق لتأكيد الطلب</span></div></div>
+</div></section><section class="slide"><div class="wrap">
+  <div class="slide-no">05</div>
+  <h2 style="max-width:30ch">خطة التطبيق في ٦ أسابيع</h2>
+  <p class="lede" style="margin-block-start:14px">بنبدأ بالطلبات والتوزيع، وبعدها التتبع والتسوية.</p>
+  <div style="margin-block-start:22px"><div style="display:grid;grid-template-columns:90px 1fr;gap:18px;padding-block:16px;border-bottom:1px solid var(--line)">
+        <b class="num" style="color:var(--accent)">أسبوع ١</b><div><b>ربط الطلبات</b><p class="small" style="margin-block-start:4px">استيراد التجار والمندوبين وتسعير المناطق.</p></div></div><div style="display:grid;grid-template-columns:90px 1fr;gap:18px;padding-block:16px;border-bottom:1px solid var(--line)">
+        <b class="num" style="color:var(--accent)">أسبوع ٢–٣</b><div><b>التوزيع</b><p class="small" style="margin-block-start:4px">تشغيل التوزيع الذكي جنب الطريقة القديمة للمقارنة.</p></div></div><div style="display:grid;grid-template-columns:90px 1fr;gap:18px;padding-block:16px;border-bottom:1px solid var(--line)">
+        <b class="num" style="color:var(--accent)">أسبوع ٤</b><div><b>التتبع</b><p class="small" style="margin-block-start:4px">تفعيل الإشعارات للعميل وصفحة التتبع.</p></div></div><div style="display:grid;grid-template-columns:90px 1fr;gap:18px;padding-block:16px;border-bottom:1px solid var(--line)">
+        <b class="num" style="color:var(--accent)">أسبوع ٥–٦</b><div><b>المستحقات</b><p class="small" style="margin-block-start:4px">أول تسوية شهرية على النظام، ومطابقتها مع إكسل.</p></div></div></div>
+</div></section><section class="slide"><div class="wrap">
+  <div class="cta-band">
+    <div><h2>عايز تشوف النظام على بياناتك؟</h2><p style="margin-block-start:10px;opacity:.9">ابعت ٥٠ طلب من آخر شهر، وهنرجعلك تقرير حقيقي من المنصة.</p></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="#contact">احجز عرض ٢٠ دقيقة</a>
+      <a class="btn btn-ghost" href="tel:+201556677889">اتصل</a>
+    </div>
+  </div>
+</div></section></div><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span><span>دليفري أو إس<small>Delivery OS</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">دليفري أو إس — منصة تشغيل لشركات التوصيل: استلام، توزيع، تتبع، وتسوية مستحقات.</p>
+        <p class="small" style="margin-block-start:14px">0155 667 7889</p>
+        <p class="small">٢١ شارع لبنان، المهندسين، الجيزة</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> دليفري أو إس — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

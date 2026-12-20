@@ -1,28 +1,302 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mu3eenak - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#06b6d422;color:#06b6d4;border:1px solid #06b6d444;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معينك — استشارة طبية أونلاين</title>
+<meta name="description" content="معينك: استشارة طبية بالفيديو مع أطباء في التخصصات المختلفة، ووصفة إلكترونية ومتابعة، بدون انتظار في العيادة.">
+<meta name="theme-color" content="#F7FBFA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El Messiri:wght@400;600;700&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">طبي</div>
-<h1>Mu3eenak</h1>
-<p>معينك استشارة طبية</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg></span>
+      <span>معينك<small>Mu3eenak</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#features">التخصصات</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">احجز استشارة</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">الرئيسية</a><a href="#features">التخصصات</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">احجز استشارة</a>
+  </div>
+</div><section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">استشارات طبية أونلاين</span>
+      <h1>دكتور في تخصصك، في نفس اليوم، من البيت</h1>
+      <p class="lede">استشارة فيديو مع أطباء معتمدين، ووصفة إلكترونية ومتابعة. بدون انتظار في العيادة وبدون مواصلات.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#pricing">احجز استشارة</a><a class="btn btn-ghost" href="#features">شوف التخصصات</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> <b>مواعيد في نفس اليوم</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg> <b>أطباء معتمدون</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg> <b>متابعة ٧ أيام</b></span></div>
+    </div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="طبيب بيتكلم مع مريض عبر فيديو في عيادة حديثة" width="1600" height="900" fetchpriority="high"><div class="float-card" style="inset-block-end:18px;inset-inline-start:18px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 11a3 3 0 1 0 0-6"/><path d="M17.5 20a5.5 5.5 0 0 0-2-4.3"/></svg><div><b>١٤ تخصص</b><br><span class="small">أطباء في القاهرة والجيزة</span></div></div></div>
+  </div>
+</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">١٤</b><span>تخصص متاح</span></div><div class="stat"><b class="num">٥ دقايق</b><span>متوسط الانتظار</span></div><div class="stat"><b class="num">٤.٧</b><span>تقييم الأطباء</span></div><div class="stat"><b class="num">٧ أيام</b><span>متابعة مجانية</span></div></div></div></section><section class="section surface-2" id="features"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">التخصصات</span>
+    <h2 style="margin-block:12px 10px">بنغطي اللي بتدور عليه أغلب الوقت</h2>
+    <p class="lede">لو حالتك محتاجة فحص سريري أو طوارئ، بنقولك تروح فين بدل ما نحجزلك استشارة مش مناسبة.</p>
+  </div>
+  
 </div>
-</body>
+  <div class="grid" style="grid-template-columns:1.25fr .75fr">
+    <article class="card reveal" style="grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+      <div>
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg></div>
+        <h3>باطنة وأطفال</h3>
+        <p style="margin-block-start:8px">كشف عام، متابعة أمراض مزمنة، واستشارات أطفال من حديثي الولادة لـ١٢ سنة.</p>
+      </div>
+      <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>باطنة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>أطفال وحديثي الولادة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تغذية</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>جلدية</span></li></ul>
+    </article>
+    <article class="card reveal reveal-d1">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>نفسية</h3><p style="margin-block-start:8px">جلسات مع أخصائي نفسي معتمد، بسرية كاملة وبدون تشخيص تلقائي.</p></article><article class="card reveal reveal-d2">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></div><h3>متابعة بالتحاليل</h3><p style="margin-block-start:8px">ارفع صورة التحاليل أو الأشعة، والدكتور يراجعها قبل الاستشارة.</p></article>
+  </div>
+</div></section><section class="section"><div class="wrap split split--flip">
+  <div class="reveal">
+    <span class="eyebrow">إزاي بتحجز</span>
+    <h2 style="margin-block:12px 14px">استشارة كاملة، مش مكالمة سريعة</h2>
+    <p class="lede">الدكتور بيفتح ملفك قبل الميعاد، والمكالمة ٢٠ دقيقة كاملة. بعدها بتوصلك وصفة إلكترونية وتقرير مكتوب، وتقدر تتابع مع نفس الدكتور ٧ أيام.</p>
+    <ul class="checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>٢٠ دقيقة مع الدكتور</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>وصفة إلكترونية معتمدة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تقرير مكتوب في ملفك</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>متابعة ٧ أيام بنفس السعر</span></li></ul>
+    <a class="btn btn-ghost" href="#pricing" style="margin-block-start:22px">شوف الباقات</a>
+  </div>
+  <div class="split-media reveal reveal-d1"><img src="assets/hero.webp" alt="استشارة فيديو مع طبيب" width="1600" height="900" loading="lazy"></div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">٣ خطوات</span>
+    <h2 style="margin-block:12px 10px">من الحجز للوصفة</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg);border-color:var(--line)">
+      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
+        <span class="badge">01</span><h3 style="margin:0">اختار التخصص</h3>
+      </div>
+      <p>وتشوف أقرب مواعيد متاحة وسعر الاستشارة.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg);border-color:var(--line)">
+      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
+        <span class="badge">02</span><h3 style="margin:0">ادفع واحجز</h3>
+      </div>
+      <p>الدفع أونلاين، والتأكيد بيوصلك على واتساب.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg);border-color:var(--line)">
+      <div style="display:flex;align-items:center;gap:10px;margin-block-end:10px">
+        <span class="badge">03</span><h3 style="margin:0">اتكلم مع الدكتور</h3>
+      </div>
+      <p>فيديو من المتصفح، وبدون تحميل برنامج.</p></article></div>
+</div></section><section class="section" id="pricing"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">الباقات</span>
+    <h2 style="margin-block:12px 10px">أسعار واضحة قبل الحجز</h2>
+    <p class="lede">السعر بيشمل الاستشارة والوصفة والتقرير والمتابعة ٧ أيام.</p>
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card reveal reveal-d1" style=";display:flex;flex-direction:column">
+      <h3>استشارة واحدة</h3>
+      <p style="margin-block-start:6px">٢٠ دقيقة</p>
+      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">150</b>
+        <span class="small">ج.م</span></div>
+      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>استشارة فيديو ٢٠ دقيقة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>وصفة إلكترونية</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تقرير مكتوب</span></li></ul>
+      <a class="btn btn-ghost" href="#contact" style="margin-block-start:auto">احجز استشارة</a></article><article class="card reveal reveal-d2" style="border-color:var(--accent);box-shadow:var(--shadow-1);;display:flex;flex-direction:column">
+      <span class="badge" style="margin-block-end:10px">الأكثر طلباً</span><h3>متابعة شهرية</h3>
+      <p style="margin-block-start:6px">٣ استشارات</p>
+      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">380</b>
+        <span class="small">ج.م / شهر</span></div>
+      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>٣ استشارات في الشهر</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>نفس الدكتور</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>متابعة على واتساب</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>خصم على التحاليل</span></li></ul>
+      <a class="btn btn-primary" href="#contact" style="margin-block-start:auto">اشترك</a></article><article class="card reveal reveal-d3" style=";display:flex;flex-direction:column">
+      <h3>باقة عائلية</h3>
+      <p style="margin-block-start:6px">٥ أفراد</p>
+      <div style="margin-block:18px 6px"><b class="num" style="font-family:var(--font-display);font-size:1.9rem">700</b>
+        <span class="small">ج.م / شهر</span></div>
+      <ul class="checklist" style="margin-block:14px 20px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>٥ أفراد في نفس الباقة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>كل التخصصات</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>أولوية في المواعيد</span></li></ul>
+      <a class="btn btn-ghost" href="#contact" style="margin-block-start:auto">اشترك للعيلة</a></article></div>
+  <p class="small" style="margin-block-start:16px">الاستشارة لا تشمل تكلفة التحاليل أو الأدوية. الحالات الطارئة لازم تروح أقرب طوارئ.</p>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">تجارب</span>
+    <h2 style="margin-block:12px 10px">ناس حجزت وارتاحت</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g2"><blockquote class="quote reveal">
+  <p>"حجزت لأمي الساعة ١٠ الصبح واتكلمت ١٢. الدكتور كان فاهم ملفها ومتابع. وفّرت يوم كامل في العيادة."</p>
+  <footer><span class="avatar">ر</span><span><b style="color:var(--ink);display:block">ريم عبد الحميد</b>الجيزة</span></footer>
+</blockquote><blockquote class="quote reveal">
+  <p>"كنت خايف أونلاين يكون كلام عام، بس الدكتور طلب تحاليل وشرح النتيجة بالتفصيل."</p>
+  <footer><span class="avatar">أ</span><span><b style="color:var(--ink);display:block">أحمد يوسف</b>القاهرة</span></footer>
+</blockquote></div>
+</div></section><section class="section" id="faq"><div class="wrap" style="max-width:900px">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">أسئلة</span>
+    <h2 style="margin-block:12px 10px">أسئلة مهمة</h2>
+    
+  </div>
+  
+</div>
+  <div class="accordion reveal"><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>الاستشارة تنفع لأي حالة؟</span><i>+</i></button>
+      <div class="acc-panel">لا. الحالات الطارئة (ألم صدر، إصابات، نزيف) لازم تروح طوارئ فوراً. كذلك الحالات اللي محتاجة فحص سريري بنقولك تروح عيادة.</div>
+    </div><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>الوصفة معتمدة؟</span><i>+</i></button>
+      <div class="acc-panel">أيوه، الأطباء معتمدون من نقابة الأطباء، والوصفة بتطلع باسم الدكتور ورقم ترخيصه.</div>
+    </div><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>أقدر أتابع مع نفس الدكتور؟</span><i>+</i></button>
+      <div class="acc-panel">أيوه، لمدة ٧ أيام بعد الاستشارة بدون رسوم إضافية، وبعدها بتحجز استشارة متابعة بسعر مخفض.</div>
+    </div><div class="acc-item" data-open="false">
+      <button class="acc-btn" aria-expanded="false"><span>الدفع إزاي؟</span><i>+</i></button>
+      <div class="acc-panel">بطاقة أو محفظة إلكترونية أو فوري. الحجز بيتأكد بعد الدفع.</div>
+    </div></div>
+</div></section><section class="section section--tight"><div class="wrap">
+  <div class="cta-band reveal">
+    <div>
+      <h2>محتاج تكلم دكتور النهاردة؟</h2>
+      <p style="margin-block-start:10px;opacity:.88;max-width:40ch">المواعيد مفتوحة لحد ١١ بالليل، وفيه مواعيد في نفس اليوم.</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="#contact">اطلب عرض سعر</a>
+    </div>
+  </div>
+</div></section><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><path d="M4 13h3v6H5.5A1.5 1.5 0 0 1 4 17.5V13ZM20 13h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5V13Z"/></svg></span><span>معينك<small>Mu3eenak</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">معينك — استشارات طبية أونلاين بالفيديو مع أطباء معتمدين، ووصفة إلكترونية ومتابعة.</p>
+        <p class="small" style="margin-block-start:14px">0100 112 2334</p>
+        <p class="small">٥ شارع مصدق، الدقي، الجيزة</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> معينك — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

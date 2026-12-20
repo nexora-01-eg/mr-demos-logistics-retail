@@ -1,28 +1,257 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Motor Garage - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#6b728022;color:#6b7280;border:1px solid #6b728044;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موتور جاراج — ورشة صيانة وإصلاح</title>
+<meta name="description" content="موتور جاراج: ميكانيكا وكهرباء وتكييف وسمكرة، بتشخيص كمبيوتر وتقرير مكتوب قبل أي شغل.">
+<meta name="theme-color" content="#1A1A1B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar:wght@400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">ورشة</div>
-<h1>Motor Garage</h1>
-<p>ورشة موتور صيانة وإصلاح</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3a5 5 0 0 0-4.6 7L3 17.4 6.6 21l7.4-7.4A5 5 0 0 0 21 9l-3 1-2-2 1-3a5 5 0 0 0-2-2Z"/></svg></span>
+      <span>موتور جاراج<small>Motor Garage</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">عن الورشة</a><a href="#contact">الأسعار</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">احجز ميعاد</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">عن الورشة</a><a href="#contact">الأسعار</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">احجز ميعاد</a>
+  </div>
+</div><section class="hero hero--overlay">
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">ورشة صيانة — المعادي</span>
+      <h1 style="max-width:22ch">بنقولك العيب إيه وبتكلف كام، قبل ما نفك مسمار</h1>
+      <p class="lede">ميكانيكا وكهرباء وتكييف وسمكرة، بتشخيص كمبيوتر وتقرير مكتوب بالصور. مفيش شغل من غير موافقتك.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#contact">احجز ميعاد</a><a class="btn btn-ghost" href="#services">شوف الخدمات</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg> <b>تشخيص كمبيوتر</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg> <b>ضمان ٦ شهور</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> <b>تسليم في نفس اليوم</b></span></div>
+    </div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="عربية على رافعة داخل ورشة صيانة حديثة" width="1600" height="900" fetchpriority="high"><div class="float-card" style="inset-block-end:20px;inset-inline-start:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3a5 5 0 0 0-4.6 7L3 17.4 6.6 21l7.4-7.4A5 5 0 0 0 21 9l-3 1-2-2 1-3a5 5 0 0 0-2-2Z"/></svg><div><b>تقرير مكتوب</b><br><span class="small">بالصور والتكلفة قبل الشغل</span></div></div></div>
+  </div>
+</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">٦</b><span>شهور ضمان</span></div><div class="stat"><b class="num">٣٢٠</b><span>عربية شهرياً</span></div><div class="stat"><b class="num">٤</b><span>تخصصات</span></div><div class="stat"><b class="num">٩٢٪</b><span>إصلاح من أول مرة</span></div></div></div></section><section class="section surface-2" id="services"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">الخدمات</span>
+    <h2 style="margin-block:12px 10px">كل حاجة تحت الكابوت</h2>
+    <p class="lede">فريق واحد بيعمل التشخيص والإصلاح، فمفيش تحويل بين ورش.</p>
+  </div>
+  
 </div>
-</body>
+  <div class="grid g3"><article class="card reveal reveal-d1">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3a5 5 0 0 0-4.6 7L3 17.4 6.6 21l7.4-7.4A5 5 0 0 0 21 9l-3 1-2-2 1-3a5 5 0 0 0-2-2Z"/></svg></div><h3>ميكانيكا</h3><p style="margin-block-start:8px">موتور، فتيس، تعليق، وفرامل — بقطع أصلية أو بديلة بموافقتك.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تغيير زيت وفلاتر</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>فتيس وكلتش</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تعليق وفرامل</span></li></ul></article><article class="card reveal reveal-d2">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-7 4 14L16 12h5"/></svg></div><h3>كهرباء وتشخيص</h3><p style="margin-block-start:8px">فحص كمبيوتر لكل الأنظمة، وتحديد العيب بدقة قبل التغيير.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>فحص أعطال</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>بطارية ودينامو</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>حساسات</span></li></ul></article><article class="card reveal reveal-d3">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3s1-1 1-2.5S12 3 12 3Z"/></svg></div><h3>تكييف</h3><p style="margin-block-start:8px">شحن فريون، تغيير كومبروسور، وتنظيف دورة التكييف.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>شحن فريون</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تسريب وتنظيف</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>كمبروسور</span></li></ul></article></div>
+</div></section><section class="section"><div class="wrap split ">
+  <div class="split-media reveal"><img src="assets/hero.webp" alt="ورشة صيانة سيارات" width="1600" height="900" loading="lazy"></div>
+  <div class="reveal reveal-d1">
+    <span class="eyebrow">عن الورشة</span>
+    <h2 style="margin-block:12px 14px">شغل موثق بالصور من أول لآخر</h2>
+    <p class="lede">كل عربية بتتسجل برقم، وبنصور العيب قبل الإصلاح وبعده. التقرير بيتبعت على واتساب، وفيه التكلفة قبل الموافقة.</p>
+    <div class="grid g2" style="margin-block-start:22px">
+      <div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٣٢٠</b><p class="small" style="margin-block-start:4px">عربية شهرياً</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٦</b><p class="small" style="margin-block-start:4px">شهور ضمان</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٤</b><p class="small" style="margin-block-start:4px">فنيين</p></div>
+    </div>
+  </div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">إزاي بنشتغل</span>
+    <h2 style="margin-block:12px 10px">٣ خطوات وانت مطمن</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></div><h3>احجز</h3><p style="margin-block-start:8px">حدد الميعاد، وهنستقبل العربية في الوقت المحدد.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></div><h3>تشخيص وتقرير</h3><p style="margin-block-start:8px">فحص كمبيوتر وتقرير بالصور والتكلفة قبل أي شغل.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>إصلاح وتسليم</h3><p style="margin-block-start:8px">بعد موافقتك بننفذ، وبنسلم مع ضمان ٦ شهور.</p></article></div>
+</div></section><section class="section"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">التغطية</span>
+    <h2 style="margin-block:12px 10px">بنشتغل في إيه</h2>
+    <p class="lede">ماركات يابانية وكورية وأوروبية، وبنستقبل عربيات النقل الخفيف.</p>
+  </div>
+  
+</div>
+  <div class="pill-row reveal" style="gap:10px"><span class="chip" style="cursor:default">تويوتا</span><span class="chip" style="cursor:default">هيونداي</span><span class="chip" style="cursor:default">كيا</span><span class="chip" style="cursor:default">نيسان</span><span class="chip" style="cursor:default">شيفروليه</span><span class="chip" style="cursor:default">فولكسفاجن</span><span class="chip" style="cursor:default">سكودا</span><span class="chip" style="cursor:default">بيجو</span><span class="chip" style="cursor:default">رينو</span><span class="chip" style="cursor:default">فيات</span><span class="chip" style="cursor:default">ميتسوبيشي</span><span class="chip" style="cursor:default">سوزوكي</span></div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">عملاء</span>
+    <h2 style="margin-block:12px 10px">ناس بترجع</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g2"><blockquote class="quote reveal">
+  <p>"قالولي العيب والتكلفة قبل ما يفتحوا، ومكانش في أي زيادة في الآخر. ده اللي خلى الورشة عندي ثقة."</p>
+  <footer><span class="avatar">ط</span><span><b style="color:var(--ink);display:block">طارق عبد العزيز</b>عميل — ٣ سنين</span></footer>
+</blockquote><blockquote class="quote reveal">
+  <p>"التكييف كان مش شغال من سنة، صلحوه في نفس اليوم بضمان."</p>
+  <footer><span class="avatar">ه</span><span><b style="color:var(--ink);display:block">هبة مصطفى</b>عميلة</span></footer>
+</blockquote></div>
+</div></section><section class="section" id="contact"><div class="wrap split">
+  <div class="reveal">
+    <span class="eyebrow">تواصل</span>
+    <h2 style="margin-block:12px 14px">احجز ميعاد في الورشة</h2>
+    <p class="lede">ابعت نوع العربية والعيب، وهنرد عليك بميعاد وتقدير مبدئي للتكلفة.</p>
+    <ul class="checklist" style="margin-block-start:22px">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><span>0111 223 3445</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>طريق الأوتوستراد، المعادي، القاهرة</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>السبت – الخميس، ٨ ص – ٧ م</span></li>
+    </ul>
+  </div>
+  <form class="card reveal reveal-d1" style="display:grid;gap:14px" onsubmit="event.preventDefault();this.querySelector('.form-note').hidden=false">
+    <div class="field"><label for="f-name">الاسم</label><input id="f-name" required placeholder="اسمك بالكامل"></div>
+    <div class="field"><label for="f-phone">الموبايل</label><input id="f-phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+    <div class="field"><label for="f-type">نوع الطلب</label>
+      <select id="f-type"><option>صيانة دورية</option><option>عطل ميكانيكا</option><option>كهرباء وتشخيص</option><option>تكييف</option><option>سمكرة</option></select></div>
+    <div class="field"><label for="f-msg">تفاصيل</label><input id="f-msg" placeholder="اكتب احتياجك في سطر"></div>
+    <button class="btn btn-primary" type="submit">ابعت الطلب</button>
+    <p class="form-note small" hidden style="color:var(--accent)">تم تسجيل الطلب — هنكلمك خلال ساعات العمل.</p>
+  </form>
+</div></section><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3a5 5 0 0 0-4.6 7L3 17.4 6.6 21l7.4-7.4A5 5 0 0 0 21 9l-3 1-2-2 1-3a5 5 0 0 0-2-2Z"/></svg></span><span>موتور جاراج<small>Motor Garage</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">موتور جاراج — ورشة صيانة وإصلاح سيارات في المعادي، بتشخيص كمبيوتر وضمان ٦ شهور.</p>
+        <p class="small" style="margin-block-start:14px">0111 223 3445</p>
+        <p class="small">طريق الأوتوستراد، المعادي، القاهرة</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> موتور جاراج — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

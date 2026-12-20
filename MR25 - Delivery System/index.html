@@ -1,28 +1,301 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delivery System - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#22c55e22;color:#22c55e;border:1px solid #22c55e44;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليفري سيستم — إدارة وتقارير التشغيل</title>
+<meta name="description" content="دليفري سيستم: لوحة إدارة لعمليات التوصيل — توزيع الطلبات، متابعة المندوبين، وتقارير التكلفة والتسليم.">
+<meta name="theme-color" content="#F6F8FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">توصيل</div>
-<h1>Delivery System</h1>
-<p>نظام توصيل إدارة وتقارير</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
-</body>
+<body><div class="app">
+  <aside class="side" id="side">
+    <a class="brand" href="index.html"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v12H4z"/><path d="M4 8l2-4h12l2 4M9 12h6"/></svg></span><span>دليفري سيستم<small>Delivery System</small></span></a>
+    <a class="side-link" href="#" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>نظرة عامة</span></a><a class="side-link" href="#" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v12H4z"/><path d="M4 8l2-4h12l2 4M9 12h6"/></svg><span>الطلبات</span></a><a class="side-link" href="#" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 11a3 3 0 1 0 0-6"/><path d="M17.5 20a5.5 5.5 0 0 0-2-4.3"/></svg><span>المناديب</span></a><a class="side-link" href="#" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h6.5"/></svg><span>المسارات</span></a><a class="side-link" href="#" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>التقارير</span></a><a class="side-link" href="#" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1Z"/></svg><span>الإعدادات</span></a>
+    <div class="side-foot">الخطة: أعمال<br>٥ مستخدمين متصلين</div>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <button class="side-toggle btn btn-ghost" style="min-height:38px;padding:.4em .8em" aria-label="القائمة">☰</button>
+      <h1>تقارير التشغيل</h1>
+      <div class="grow">
+        <span class="badge badge--neutral">ديسمبر ٢٠٢٦ — الشهر الحالي</span>
+        <span class="tag tag--ok"><i></i>متصل</span>
+        <a class="btn btn-ghost" href="#" style="min-height:38px;padding:.45em .9em;font-size:.85rem">تقرير جديد</a>
+      </div>
+    </div>
+    <div class="app-body">
+      <div class="kpis"><div class="kpi kpi--hero"><div class="kpi-lbl"><span>طلبات الشهر</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v12H4z"/><path d="M4 8l2-4h12l2 4M9 12h6"/></svg></div><b>28,410</b><span class="kpi-sub">+٨٪ عن نوفمبر</span><svg class="spark" viewBox="0 0 100 26" style="height:26px;margin-block-start:8px" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" points="0 15.2 14 13.9 28 13.0 42 11.9 57 11.2 71 9.9 85 8.6 100 6.8" opacity=".75"/></svg></div><div class="kpi"><div class="kpi-lbl"><span>التسليم في الوقت</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div><b>93.1%</b><span class="kpi-sub">−١.٢ نقطة</span><svg class="spark" viewBox="0 0 100 26" style="height:26px;margin-block-start:8px" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" points="0 4.2 14 4.6 28 4.9 42 4.2 57 5.1 71 5.5 85 5.3 100 5.7" opacity=".75"/></svg></div><div class="kpi"><div class="kpi-lbl"><span>تكلفة الشحنة</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/><path d="M3 7V6a2 2 0 0 1 2-2h11"/><circle cx="16.5" cy="13" r="1.2"/></svg></div><b>24.6</b><span class="kpi-sub">ج.م — أقل ٣٪</span><svg class="spark" viewBox="0 0 100 26" style="height:26px;margin-block-start:8px" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" points="0 8.6 14 9.0 28 9.5 42 9.9 57 10.4 71 10.8 85 11.2 100 11.7" opacity=".75"/></svg></div><div class="kpi"><div class="kpi-lbl"><span>شكاوى</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15V10a6 6 0 1 0-12 0v5l-2 3h16l-2-3Z"/><path d="M10 21h4"/></svg></div><b>41</b><span class="kpi-sub">١٢ مفتوحة</span><svg class="spark" viewBox="0 0 100 26" style="height:26px;margin-block-start:8px" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" points="0 13.0 14 15.2 28 13.9 42 15.6 57 17.4 71 16.5 85 18.3 100 19.6" opacity=".75"/></svg></div></div>
+      <div class="app-cols">
+        <section class="panel">
+          <div class="panel-head">
+            <div><h2>الطلبات مقابل التسليم في الوقت</h2><p class="small">آخر ١٠ أيام</p></div>
+            <div class="legend"><span><i style="background:#2F6FED"></i>طلبات</span><span><i style="background:#9FB4DA"></i>تسليم في الوقت</span></div>
+          </div>
+          <svg class="spark" viewBox="0 0 680 210" role="img" aria-label="مخطط الأداء"><line x1="0" y1="56.5" x2="680" y2="56.5" stroke="var(--line)" stroke-width="1"/><line x1="0" y1="105.0" x2="680" y2="105.0" stroke="var(--line)" stroke-width="1"/><line x1="0" y1="153.5" x2="680" y2="153.5" stroke="var(--line)" stroke-width="1"/><defs><linearGradient id="grad0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2F6FED" stop-opacity=".22"/><stop offset="100%" stop-color="#2F6FED" stop-opacity="0"/></linearGradient></defs><path d="M8.0 105.0 L81.8 89.5 L155.6 97.2 L229.3 74.0 L303.1 81.7 L376.9 62.3 L450.7 70.1 L524.4 50.7 L598.2 58.4 L672.0 35.2 L672.0 210.0 L8.0 210.0 Z" fill="url(#grad0)"/><path d="M8.0 105.0 L81.8 89.5 L155.6 97.2 L229.3 74.0 L303.1 81.7 L376.9 62.3 L450.7 70.1 L524.4 50.7 L598.2 58.4 L672.0 35.2" fill="none" stroke="#2F6FED" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="672.0" cy="35.2" r="3.4" fill="#2F6FED"/><defs><linearGradient id="grad1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9FB4DA" stop-opacity=".22"/><stop offset="100%" stop-color="#9FB4DA" stop-opacity="0"/></linearGradient></defs><path d="M8.0 120.5 L81.8 108.9 L155.6 112.8 L229.3 95.3 L303.1 101.1 L376.9 85.6 L450.7 89.5 L524.4 74.0 L598.2 79.8 L672.0 62.3" fill="none" stroke="#9FB4DA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/><circle cx="672.0" cy="62.3" r="3.4" fill="#9FB4DA"/></svg>
+          <div style="display:flex;justify-content:space-between;margin-block-start:8px" class="small">
+            <span>١٢</span><span>١٣</span><span>١٤</span><span>١٥</span><span>١٦</span><span>١٧</span><span>١٨</span><span>١٩</span><span>٢٠</span><span>٢١</span>
+          </div>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><h2>الطلبات حسب المنطقة</h2><span class="small">الشهر الحالي</span></div>
+          <div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">القاهرة</span>
+      <b class="num" style="font-size:.85rem">9800</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:100%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">الجيزة</span>
+      <b class="num" style="font-size:.85rem">7200</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:73%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">الإسكندرية</span>
+      <b class="num" style="font-size:.85rem">5100</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:52%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">المنوفية</span>
+      <b class="num" style="font-size:.85rem">3400</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:35%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">الدقهلية</span>
+      <b class="num" style="font-size:.85rem">2100</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:21%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">أسيوط</span>
+      <b class="num" style="font-size:.85rem">810</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:8%;background:var(--accent)"></i></div>
+    </div>
+        </section>
+      </div>
+      <section class="panel">
+        <div class="panel-head">
+          <div><h2>أداء المناديب</h2><p class="small">الأعلى في عدد التسليمات هذا الشهر</p></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn btn-ghost" style="min-height:36px;padding:.4em .8em;font-size:.82rem">فلتر</button>
+            <button class="btn btn-primary" style="min-height:36px;padding:.4em .9em;font-size:.82rem">تصدير</button>
+          </div>
+        </div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>المندوب</th><th class="num">تسليمات</th><th>في الوقت</th><th>المنطقة</th><th>الحالة</th><th class="num">الإنجاز</th></tr></thead>
+          <tbody><tr>
+      <td><div class="row-main"><span class="tag"><i></i>ح</span><b style="font-weight:600">حسن عبد الرحمن</b></div></td>
+      <td class="num">412</td><td>96%</td><td>القاهرة</td>
+      <td><span class="tag tag--ok"><i></i>نشط</span></td>
+      <td class="num"><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">
+        <div class="progress" style="width:64px"><i style="width:96%"></i></div><span class="small">96%</span></div></td>
+    </tr><tr>
+      <td><div class="row-main"><span class="tag"><i></i>م</span><b style="font-weight:600">مصطفى كامل</b></div></td>
+      <td class="num">388</td><td>94%</td><td>الجيزة</td>
+      <td><span class="tag tag--ok"><i></i>نشط</span></td>
+      <td class="num"><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">
+        <div class="progress" style="width:64px"><i style="width:94%"></i></div><span class="small">94%</span></div></td>
+    </tr><tr>
+      <td><div class="row-main"><span class="tag"><i></i>س</span><b style="font-weight:600">سيد مسعود</b></div></td>
+      <td class="num">351</td><td>89%</td><td>الإسكندرية</td>
+      <td><span class="tag tag--warn"><i></i>متابعة</span></td>
+      <td class="num"><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">
+        <div class="progress" style="width:64px"><i style="width:89%"></i></div><span class="small">89%</span></div></td>
+    </tr><tr>
+      <td><div class="row-main"><span class="tag"><i></i>ع</span><b style="font-weight:600">عمر فتحي</b></div></td>
+      <td class="num">298</td><td>91%</td><td>القاهرة</td>
+      <td><span class="tag tag--ok"><i></i>نشط</span></td>
+      <td class="num"><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">
+        <div class="progress" style="width:64px"><i style="width:91%"></i></div><span class="small">91%</span></div></td>
+    </tr><tr>
+      <td><div class="row-main"><span class="tag"><i></i>ر</span><b style="font-weight:600">رمضان سالم</b></div></td>
+      <td class="num">240</td><td>78%</td><td>المنوفية</td>
+      <td><span class="tag tag--late"><i></i>تدريب</span></td>
+      <td class="num"><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">
+        <div class="progress" style="width:64px"><i style="width:78%"></i></div><span class="small">78%</span></div></td>
+    </tr><tr>
+      <td><div class="row-main"><span class="tag"><i></i>ن</span><b style="font-weight:600">نادر يوسف</b></div></td>
+      <td class="num">221</td><td>95%</td><td>الجيزة</td>
+      <td><span class="tag tag--ok"><i></i>نشط</span></td>
+      <td class="num"><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end">
+        <div class="progress" style="width:64px"><i style="width:95%"></i></div><span class="small">95%</span></div></td>
+    </tr></tbody>
+        </table></div>
+      </section>
+      <div class="app-cols">
+        <section class="panel">
+          <div class="panel-head"><h2>آخر التحديثات</h2><a class="small" href="#">عرض الكل</a></div>
+          <ul style="margin:0"><li style="display:flex;gap:11px;padding-block:11px;border-bottom:1px solid var(--line)">
+      <span class="avatar" style="width:32px;height:32px;font-size:.75rem">م</span>
+      <div><b style="font-size:.88rem;font-weight:600">مصطفى كامل</b>
+      <p class="small" style="margin-block-start:2px">أغلق ٨ طلبات في الجيزة</p></div>
+      <span class="small" style="margin-inline-start:auto;white-space:nowrap">من ٦ د</span></li><li style="display:flex;gap:11px;padding-block:11px;border-bottom:1px solid var(--line)">
+      <span class="avatar" style="width:32px;height:32px;font-size:.75rem">س</span>
+      <div><b style="font-size:.88rem;font-weight:600">سيد مسعود</b>
+      <p class="small" style="margin-block-start:2px">تقرير تأخير — ٣ طلبات</p></div>
+      <span class="small" style="margin-inline-start:auto;white-space:nowrap">من ٢٢ د</span></li><li style="display:flex;gap:11px;padding-block:11px;border-bottom:1px solid var(--line)">
+      <span class="avatar" style="width:32px;height:32px;font-size:.75rem">ن</span>
+      <div><b style="font-size:.88rem;font-weight:600">نادر يوسف</b>
+      <p class="small" style="margin-block-start:2px">طلب استبدال شحنة تالفة</p></div>
+      <span class="small" style="margin-inline-start:auto;white-space:nowrap">من ٤٠ د</span></li><li style="display:flex;gap:11px;padding-block:11px;border-bottom:1px solid var(--line)">
+      <span class="avatar" style="width:32px;height:32px;font-size:.75rem">ع</span>
+      <div><b style="font-size:.88rem;font-weight:600">عمر فتحي</b>
+      <p class="small" style="margin-block-start:2px">بدأ الوردية الصباحية</p></div>
+      <span class="small" style="margin-inline-start:auto;white-space:nowrap">من ساعة</span></li></ul>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><h2>أسباب الشكاوى</h2></div>
+          <p class="small" style="margin-block-end:14px">الشهر الحالي — ٤١ شكوى</p>
+          
+        </section>
+      </div>
+      <section class="panel">
+        <div class="panel-head"><h2>أسباب الشكاوى</h2><span class="small">الشهر الحالي — ٤١ شكوى</span></div>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">تأخير</span>
+      <b class="num" style="font-size:.85rem">19</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:100%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">طلب ناقص</span>
+      <b class="num" style="font-size:.85rem">9</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:47%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">تلف</span>
+      <b class="num" style="font-size:.85rem">7</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:37%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">سوء تعامل</span>
+      <b class="num" style="font-size:.85rem">4</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:21%;background:var(--accent)"></i></div>
+    </div><div style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-block-end:12px">
+      <span class="small" style="color:var(--ink-2)">أخرى</span>
+      <b class="num" style="font-size:.85rem">2</b>
+      <div class="progress" style="grid-column:1/-1"><i style="width:11%;background:var(--accent)"></i></div>
+    </div>
+      </section>
+    </div>
+  </div>
+</div><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v12H4z"/><path d="M4 8l2-4h12l2 4M9 12h6"/></svg></span><span>دليفري سيستم<small>Delivery System</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">دليفري سيستم — إدارة عمليات التوصيل والتقارير لشركات الشحن والطلبات.</p>
+        <p class="small" style="margin-block-start:14px">0100 778 8990</p>
+        <p class="small">٧ شارع البطل أحمد عبد العزيز، المهندسين</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> دليفري سيستم — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

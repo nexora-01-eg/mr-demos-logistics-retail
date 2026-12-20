@@ -1,28 +1,257 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Falcon EMS - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#ef444422;color:#ef4444;border:1px solid #ef444444;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فالكون — خدمات إسعاف وطوارئ</title>
+<meta name="description" content="فالكون: إسعاف خاص ونقل مرضى بين المستشفيات وتغطية طبية للفعاليات، بغرف طوارئ مجهزة وفرق مدربة على مدار الساعة.">
+<meta name="theme-color" content="#FBFBFC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto Kufi Arabic:wght@400;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">إسعاف</div>
-<h1>Falcon EMS</h1>
-<p>خدمات إسعاف طوارئ ونقل</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+      <span>فالكون إسعاف<small>Falcon EMS</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#coverage">التغطية</a><a href="#about">عننا</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">اتصل بالطوارئ</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#coverage">التغطية</a><a href="#about">عننا</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">اتصل بالطوارئ</a>
+  </div>
+</div><section class="hero hero--overlay">
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">إسعاف وطوارئ — القاهرة الكبرى</span>
+      <h1 style="max-width:22ch">لما الدقايق بتفرق، بنكون في الطريق</h1>
+      <p class="lede">إسعاف مجهز بمسعفين وأطباء، ونقل مرضى بين المستشفيات، وتغطية طبية للفعاليات. خط واحد، وبنوصل في المتوسط في ٨ دقايق.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="tel:+201009988776">اتصل بالطوارئ</a><a class="btn btn-ghost" href="#contact">اطلب تغطية لفعالية</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> <b>متوسط وصول ٨ دقايق</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg> <b>ترخيص وزارة الصحة</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 11a3 3 0 1 0 0-6"/><path d="M17.5 20a5.5 5.5 0 0 0-2-4.3"/></svg> <b>طبيب + مسعفين</b></span></div>
+    </div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="عربية إسعاف ليلاً ومسعف بيحمّل نقّالة" width="1600" height="900" fetchpriority="high"><div class="float-card" style="inset-block-end:20px;inset-inline-start:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><div><b>٧:٤٠ دقيقة</b><br><span class="small">متوسط زمن الوصول — ديسمبر</span></div></div></div>
+  </div>
+</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">٨</b><span>دقايق متوسط الوصول</span></div><div class="stat"><b class="num">٢٤/٧</b><span>غرفة عمليات</span></div><div class="stat"><b class="num">٤٢</b><span>عربية إسعاف</span></div><div class="stat"><b class="num">١٬٨٠٠</b><span>حالة شهرياً</span></div></div></div></section><section class="section surface-2" id="services"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">الخدمات</span>
+    <h2 style="margin-block:12px 10px">خدمات طوارئ بنظام تشغيل واحد</h2>
+    <p class="lede">كل خدمة ليها فريق وبروتوكول، وغرفة العمليات بتتابع الحالة من أول الاتصال لحد التسليم.</p>
+  </div>
+  
 </div>
-</body>
+  <div class="grid g3"><article class="card reveal reveal-d1">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>إسعاف طوارئ</h3><p style="margin-block-start:8px">عربية مجهزة بأجهزة تنفس ومراقبة، وطبيب ومسعفين.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تغطية القاهرة الكبرى</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>أكسجين وأجهزة إنعاش</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تقرير طبي بعد الحالة</span></li></ul></article><article class="card reveal reveal-d2">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg></div><h3>نقل مرضى بين المستشفيات</h3><p style="margin-block-start:8px">نقل بين مستشفيات داخل القاهرة وخارجها، مع متابعة طبية أثناء الطريق.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>نقل بين المحافظات</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>متابعة بالكامل</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تنسيق مع المستشفى المستقبلة</span></li></ul></article><article class="card reveal reveal-d3">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 11a3 3 0 1 0 0-6"/><path d="M17.5 20a5.5 5.5 0 0 0-2-4.3"/></svg></div><h3>تغطية فعاليات</h3><p style="margin-block-start:8px">فريق طبي واقف على الأرض طول الفعالية، بعربية إسعاف جاهزة.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>مؤتمرات وسباقات</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تغطية مصانع</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تقرير بعد الفعالية</span></li></ul></article></div>
+</div></section><section class="section"><div class="wrap split ">
+  <div class="split-media reveal"><img src="assets/hero.webp" alt="غرفة عمليات الإسعاف" width="1600" height="900" loading="lazy"></div>
+  <div class="reveal reveal-d1">
+    <span class="eyebrow">غرفة العمليات</span>
+    <h2 style="margin-block:12px 14px">كل حالة ليها رقم، وكل خطوة مسجلة</h2>
+    <p class="lede">من لحظة الاتصال، الحالة بتتسجل في غرفة العمليات برقم، وبيتحدد أقرب عربية، وبيتم إبلاغ المستشفى المستقبلة قبل الوصول.</p>
+    <div class="grid g2" style="margin-block-start:22px">
+      <div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٩٦٪</b><p class="small" style="margin-block-start:4px">حالات وصلت في الوقت</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٤</b><p class="small" style="margin-block-start:4px">خطوط طوارئ</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">١٢</b><p class="small" style="margin-block-start:4px">سيارة احتياطي</p></div>
+    </div>
+  </div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">إزاي بنتحرك</span>
+    <h2 style="margin-block:12px 10px">من الاتصال للتسليم</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg></div><h3>الاتصال</h3><p style="margin-block-start:8px">بتتكلم مع مشغّل مدرّب بيسجل الموقع والحالة في ٤٠ ثانية.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h6.5"/></svg></div><h3>التحرك</h3><p style="margin-block-start:8px">أقرب عربية بتتحرك، وبتبعتلك لينك تتبع للحالة.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>التسليم</h3><p style="margin-block-start:8px">تسليم للمستشفى مع تقرير طبي وملف الحالة.</p></article></div>
+</div></section><section class="section"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">التغطية</span>
+    <h2 style="margin-block:12px 10px">بنغطي القاهرة الكبرى والطرق السريعة</h2>
+    <p class="lede">التغطية ٢٤ ساعة، والوصول خارج النطاق بيتم بعد تأكيد الوقت مع غرفة العمليات.</p>
+  </div>
+  
+</div>
+  <div class="pill-row reveal" style="gap:10px"><span class="chip" style="cursor:default">القاهرة</span><span class="chip" style="cursor:default">الجيزة</span><span class="chip" style="cursor:default">القليوبية</span><span class="chip" style="cursor:default">مدينة نصر</span><span class="chip" style="cursor:default">المعادي</span><span class="chip" style="cursor:default">الشيخ زايد</span><span class="chip" style="cursor:default">٦ أكتوبر</span><span class="chip" style="cursor:default">القاهرة الجديدة</span><span class="chip" style="cursor:default">العاصمة الإدارية</span><span class="chip" style="cursor:default">طريق الإسكندرية الصحراوي</span><span class="chip" style="cursor:default">طريق العين السخنة</span><span class="chip" style="cursor:default">الإسماعيلية</span></div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">ثقة</span>
+    <h2 style="margin-block:12px 10px">جهات بتعتمد علينا</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g2"><blockquote class="quote reveal">
+  <p>"الاتصال كان واضح والوصول أسرع من المتوقع. الفريق تعامل باحتراف مع حالة صعبة."</p>
+  <footer><span class="avatar">د</span><span><b style="color:var(--ink);display:block">د. هشام عبد العال</b>مدير مستشفى خاص</span></footer>
+</blockquote><blockquote class="quote reveal">
+  <p>"غطينا سباق ٥٠٠ مشارك بدون أي مشكلة، والتقرير وصل في نفس اليوم."</p>
+  <footer><span class="avatar">ن</span><span><b style="color:var(--ink);display:block">نور الدين فتحي</b>منظم فعاليات</span></footer>
+</blockquote></div>
+</div></section><section class="section" id="contact"><div class="wrap split">
+  <div class="reveal">
+    <span class="eyebrow">تواصل</span>
+    <h2 style="margin-block:12px 14px">خط الطوارئ مفتوح ٢٤ ساعة</h2>
+    <p class="lede">للحالات الحرجة اتصل مباشرة. للتغطية والعقود ابعت طلب وهنرد في نفس يوم العمل.</p>
+    <ul class="checklist" style="margin-block-start:22px">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><span>0100 998 8776</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>٦ شارع النصر، مدينة نصر، القاهرة</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>الطوارئ ٢٤ ساعة — المكتب ٩ ص – ٦ م</span></li>
+    </ul>
+  </div>
+  <form class="card reveal reveal-d1" style="display:grid;gap:14px" onsubmit="event.preventDefault();this.querySelector('.form-note').hidden=false">
+    <div class="field"><label for="f-name">الاسم</label><input id="f-name" required placeholder="اسمك بالكامل"></div>
+    <div class="field"><label for="f-phone">الموبايل</label><input id="f-phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+    <div class="field"><label for="f-type">نوع الطلب</label>
+      <select id="f-type"><option>حالة طوارئ</option><option>نقل مريض</option><option>تغطية فعالية</option><option>عقد سنوي لشركة</option></select></div>
+    <div class="field"><label for="f-msg">تفاصيل</label><input id="f-msg" placeholder="اكتب احتياجك في سطر"></div>
+    <button class="btn btn-primary" type="submit">ابعت الطلب</button>
+    <p class="form-note small" hidden style="color:var(--accent)">تم تسجيل الطلب — هنكلمك خلال ساعات العمل.</p>
+  </form>
+</div></section><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></span><span>فالكون إسعاف<small>Falcon EMS</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">فالكون — إسعاف خاص وطوارئ ونقل مرضى وتغطية طبية للفعاليات في القاهرة الكبرى.</p>
+        <p class="small" style="margin-block-start:14px">0100 998 8776</p>
+        <p class="small">٦ شارع النصر، مدينة نصر، القاهرة</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> فالكون إسعاف — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>

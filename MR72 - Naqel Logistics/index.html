@@ -1,28 +1,257 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Naqel Logistics - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#60a5fa22;color:#60a5fa;border:1px solid #60a5fa44;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ناقل — شحن وتوزيع ولوجستيات</title>
+<meta name="description" content="ناقل: شحن بري وتوزيع ومخازن، بحلول لوجستية للشركات — من المستورد للتاجر، ومن المصنع للفرع.">
+<meta name="theme-color" content="#F5F7FA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700&family=IBM Plex Sans Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+
 </head>
-<body>
-<div class="hero">
-<div class="badge">لوجستيات</div>
-<h1>Naqel Logistics</h1>
-<p>ناقل لوجستيات شحن وتوزيع</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
+<body><header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></span>
+      <span>ناقل لوجستيكس<small>Naqel Logistics</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#coverage">التغطية</a><a href="#about">عننا</a><a href="#contact">تواصل</a></nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#contact">اطلب عرض سعر</a>
+    </div>
+    <button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" data-open="false">
+  <div class="drawer-scrim"></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="القائمة">
+    <button class="drawer-close" aria-label="إغلاق">✕</button>
+    <a href="index.html">الرئيسية</a><a href="#services">الخدمات</a><a href="#coverage">التغطية</a><a href="#about">عننا</a><a href="#contact">تواصل</a>
+    <a class="btn btn-primary" href="#contact" style="margin-block-start:16px">اطلب عرض سعر</a>
+  </div>
+</div><section class="hero hero--overlay">
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">شحن وتوزيع — مصر</span>
+      <h1 style="max-width:22ch">بضاعتك تتحرك بجدول، مش بالتقدير</h1>
+      <p class="lede">شحن بري وتوزيع ومخازن، بعقد خدمة واضح ومؤشرات أداء شهرية. من المستورد للتاجر، ومن المصنع للفرع.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#contact">اطلب عرض سعر</a><a class="btn btn-ghost" href="#services">شوف الخدمات</a></div>
+      <div class="hero-trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg> <b>٢٢٠ عربية</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> <b>١٨ محافظة</b></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> <b>تقارير شهرية</b></span></div>
+    </div>
+    <div class="hero-media reveal reveal-d1"><img src="assets/hero.webp" alt="محطة حاويات بميناء الإسكندرية من الجو" width="1600" height="900" fetchpriority="high"><div class="float-card" style="inset-block-end:20px;inset-inline-start:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><b>٩٧.٤٪</b><br><span class="small">تسليم في الموعد — نوفمبر</span></div></div></div>
+  </div>
+</section><section class="section section--tight"><div class="wrap"><div class="stat-row reveal"><div class="stat"><b class="num">٢٢٠</b><span>عربية في الأسطول</span></div><div class="stat"><b class="num">١٨</b><span>محافظة</span></div><div class="stat"><b class="num">٩٧.٤٪</b><span>تسليم في الموعد</span></div><div class="stat"><b class="num">٤</b><span>مخازن</span></div></div></div></section><section class="section surface-2" id="services"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">الخدمات</span>
+    <h2 style="margin-block:12px 10px">ثلاث خدمات بتشتغل على نفس الشبكة</h2>
+    <p class="lede">الشحنة بتدخل شبكة واحدة: مخزن، توزيع، وتتبع — بغض النظر عن نوع العميل.</p>
+  </div>
+  
 </div>
-</body>
+  <div class="grid g3"><article class="card reveal reveal-d1">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg></div><h3>شحن بري</h3><p style="margin-block-start:8px">حمولات كاملة وجزئية بين المحافظات، بعربيات مغلقة ومبردة.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>حمولة كاملة FTL</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>حمولة جزئية LTL</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>عربيات مبردة</span></li></ul></article><article class="card reveal reveal-d2">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h6.5"/></svg></div><h3>توزيع للفروع</h3><p style="margin-block-start:8px">توزيع يومي أو أسبوعي لسلاسل المحلات والصيدليات.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>مسارات ثابتة</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>تسليم بمواعيد</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>إثبات تسليم مصور</span></li></ul></article><article class="card reveal reveal-d3">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></div><h3>تخزين ومناولة</h3><p style="margin-block-start:8px">٤ مخازن في القاهرة والإسكندرية، بإدارة مخزون وتقارير.</p>
+      <ul class="checklist" style="margin-block-start:14px"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>مخزن ٤٬٠٠٠ م²</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>جرد شهري</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>مناولة وتغليف</span></li></ul></article></div>
+</div></section><section class="section"><div class="wrap split ">
+  <div class="split-media reveal"><img src="assets/hero.webp" alt="عمليات شحن وتوزيع" width="1600" height="900" loading="lazy"></div>
+  <div class="reveal reveal-d1">
+    <span class="eyebrow">الشبكة</span>
+    <h2 style="margin-block:12px 14px">شبكة واحدة، ومؤشر أداء واحد</h2>
+    <p class="lede">كل شحنة ليها رقم تتبع من أول تحميل. عميلنا بيشوف مؤشرات الأداء شهرياً: نسبة التسليم في الموعد، الشكاوى، والتكلفة لكل شحنة — بنفس الأرقام اللي بنشوفها إحنا.</p>
+    <div class="grid g2" style="margin-block-start:22px">
+      <div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٩٧.٤٪</b><p class="small" style="margin-block-start:4px">في الموعد</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٠.٨٪</b><p class="small" style="margin-block-start:4px">تلفيات</p></div><div><b class="num" style="font-family:var(--font-display);font-size:1.5rem">٢٤ ساعة</b><p class="small" style="margin-block-start:4px">متوسط النقل</p></div>
+    </div>
+  </div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">إزاي بنشتغل</span>
+    <h2 style="margin-block:12px 10px">من التعاقد للتشغيل</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g3"><article class="card card--flat reveal reveal-d1" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>تقييم</h3><p style="margin-block-start:8px">بنشوف حجم الشحنات والمسارات والتغليف، وبنحسب التكلفة.</p></article><article class="card card--flat reveal reveal-d2" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h6.5"/></svg></div><h3>تشغيل تجريبي</h3><p style="margin-block-start:8px">شهر تشغيل على مسار واحد، ومقارنة الأرقام بالوضع الحالي.</p></article><article class="card card--flat reveal reveal-d3" style="background:var(--bg)">
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.4 3.2 7.6 7.5 9 4.3-1.4 7.5-4.6 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>عقد وتوسيع</h3><p style="margin-block-start:8px">بعد ما الأرقام تثبت، بنوسع لكل المسارات.</p></article></div>
+</div></section><section class="section"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">التغطية</span>
+    <h2 style="margin-block:12px 10px">بنغطي ١٨ محافظة</h2>
+    <p class="lede">خطوط يومية بين القاهرة والإسكندرية والدلتا، وخطوط أسبوعية للصعيد.</p>
+  </div>
+  
+</div>
+  <div class="pill-row reveal" style="gap:10px"><span class="chip" style="cursor:default">القاهرة</span><span class="chip" style="cursor:default">الجيزة</span><span class="chip" style="cursor:default">الإسكندرية</span><span class="chip" style="cursor:default">القليوبية</span><span class="chip" style="cursor:default">المنوفية</span><span class="chip" style="cursor:default">الغربية</span><span class="chip" style="cursor:default">الدقهلية</span><span class="chip" style="cursor:default">الشرقية</span><span class="chip" style="cursor:default">البحيرة</span><span class="chip" style="cursor:default">كفر الشيخ</span><span class="chip" style="cursor:default">دمياط</span><span class="chip" style="cursor:default">بورسعيد</span><span class="chip" style="cursor:default">الإسماعيلية</span><span class="chip" style="cursor:default">السويس</span><span class="chip" style="cursor:default">الفيوم</span><span class="chip" style="cursor:default">بني سويف</span><span class="chip" style="cursor:default">المنيا</span><span class="chip" style="cursor:default">أسيوط</span></div>
+</div></section><section class="section surface-2"><div class="wrap">
+  <div class="kicker reveal">
+  <div style="max-width:44rem">
+    <span class="eyebrow">عملاء</span>
+    <h2 style="margin-block:12px 10px">شركات بتعتمد على الشبكة</h2>
+    
+  </div>
+  
+</div>
+  <div class="grid g2"><blockquote class="quote reveal">
+  <p>"كنا بنشتغل بـ٣ شركات نقل. بعد سنة مع ناقل بقينا على شركة واحدة، والتكلفة قلت ١١٪."</p>
+  <footer><span class="avatar">م</span><span><b style="color:var(--ink);display:block">محمود الشاذلي</b>مدير عمليات — شركة توزيع</span></footer>
+</blockquote><blockquote class="quote reveal">
+  <p>"التقرير الشهري هو اللي خلانا نكمل. بنشوف نفس الأرقام اللي هما بيشوفوها."</p>
+  <footer><span class="avatar">س</span><span><b style="color:var(--ink);display:block">سلمى فؤاد</b>مديرة لوجستيات — مصنع أغذية</span></footer>
+</blockquote></div>
+</div></section><section class="section" id="contact"><div class="wrap split">
+  <div class="reveal">
+    <span class="eyebrow">تواصل</span>
+    <h2 style="margin-block:12px 14px">اطلب عرض سعر لعقد سنوي</h2>
+    <p class="lede">بنحتاج حجم الشحنات الشهري، المسارات، ونوع البضاعة — والعرض بيوصلك في ٣ أيام عمل.</p>
+    <ul class="checklist" style="margin-block-start:22px">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><span>0100 667 7112</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>ميناء الإسكندرية — مكتب القاهرة: ٢٢ شارع الجلاء</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>الأحد – الخميس، ٩ ص – ٦ م</span></li>
+    </ul>
+  </div>
+  <form class="card reveal reveal-d1" style="display:grid;gap:14px" onsubmit="event.preventDefault();this.querySelector('.form-note').hidden=false">
+    <div class="field"><label for="f-name">الاسم</label><input id="f-name" required placeholder="اسمك بالكامل"></div>
+    <div class="field"><label for="f-phone">الموبايل</label><input id="f-phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+    <div class="field"><label for="f-type">نوع الطلب</label>
+      <select id="f-type"><option>عقد سنوي</option><option>شحن لمرة واحدة</option><option>تخزين</option><option>توزيع للفروع</option></select></div>
+    <div class="field"><label for="f-msg">تفاصيل</label><input id="f-msg" placeholder="اكتب احتياجك في سطر"></div>
+    <button class="btn btn-primary" type="submit">ابعت الطلب</button>
+    <p class="form-note small" hidden style="color:var(--accent)">تم تسجيل الطلب — هنكلمك خلال ساعات العمل.</p>
+  </form>
+</div></section><footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-block-end:14px">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></span><span>ناقل لوجستيكس<small>Naqel Logistics</small></span>
+        </a>
+        <p class="small" style="max-width:34ch">ناقل لوجستيكس — شحن بري وتوزيع وتخزين للشركات، بتغطية ١٨ محافظة.</p>
+        <p class="small" style="margin-block-start:14px">0100 667 7112</p>
+        <p class="small">ميناء الإسكندرية — مكتب القاهرة: ٢٢ شارع الجلاء</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="#services">كل الخدمات</a></li><li><a href="#pricing">الأسعار</a></li></ul></div><div><h4>الشركة</h4><ul><li><a href="#about">عننا</a></li><li><a href="#contact">تواصل</a></li></ul></div><div><h4>الدعم</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#faq">سياسة الخصوصية</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span data-year>2026</span> ناقل لوجستيكس — جميع الحقوق محفوظة.</span>
+      <div class="socials"><a href="https://wa.me/" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.5-.8-1 .8a5 5 0 0 1-2.3-2.3l.8-1L10.7 9c-.5 0-1 .4-1 1Z"/></svg></a><a href="https://instagram.com/" aria-label="إنستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a><a href="https://facebook.com/" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a></div>
+    </div>
+  </div>
+</footer><script>
+(function(){
+  var d=document;
+  function q(s,r){return (r||d).querySelector(s)}
+  function qa(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))}
+
+  /* mobile drawer */
+  var burger=q('.burger'),drawer=q('.drawer'),scrim=q('.drawer-scrim'),closeBtn=q('.drawer-close');
+  function setDrawer(open){
+    if(!drawer)return;
+    drawer.setAttribute('data-open',open?'true':'false');
+    if(burger)burger.setAttribute('aria-expanded',open?'true':'false');
+    d.documentElement.style.overflow=open?'hidden':'';
+  }
+  if(burger)burger.addEventListener('click',function(){setDrawer(true)});
+  if(scrim)scrim.addEventListener('click',function(){setDrawer(false)});
+  if(closeBtn)closeBtn.addEventListener('click',function(){setDrawer(false)});
+  if(drawer)qa('a',drawer).forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* app sidebar on mobile */
+  var sideBtn=q('.side-toggle'),side=q('.side');
+  if(sideBtn&&side){
+    sideBtn.addEventListener('click',function(){
+      var open=side.getAttribute('data-open')==='true';
+      side.setAttribute('data-open',open?'false':'true');
+    });
+    qa('.side-link',side).forEach(function(a){a.addEventListener('click',function(){
+      if(window.innerWidth<1024)side.setAttribute('data-open','false');
+    })});
+  }
+
+  /* reveal on scroll */
+  var items=qa('.reveal');
+  if('IntersectionObserver' in window && items.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('is-in')}) }
+
+  /* accordion */
+  qa('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.acc-item');
+      var open=item.getAttribute('data-open')==='true';
+      qa('.acc-item').forEach(function(i){i.setAttribute('data-open','false');
+        var b=q('.acc-btn',i); if(b)b.setAttribute('aria-expanded','false')});
+      if(!open){item.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  /* filter chips -> tiles */
+  qa('[data-filter-group]').forEach(function(group){
+    var chips=qa('.chip',group);
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+        chip.setAttribute('aria-pressed','true');
+        var f=chip.getAttribute('data-filter');
+        qa('[data-cat]').forEach(function(el){
+          var show=(f==='all'||el.getAttribute('data-cat')===f);
+          el.style.display=show?'':'none';
+        });
+      });
+    });
+  });
+
+  /* live counter */
+  qa('[data-count]').forEach(function(el){
+    var target=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){el.textContent=target.toLocaleString('en-US')+suffix;return}
+    var start=null,dur=1100;
+    function step(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('en-US')+suffix;
+      if(p<1)requestAnimationFrame(step);
+    }
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){requestAnimationFrame(step);io2.disconnect()}})
+    },{threshold:.4});
+    io2.observe(el);
+  });
+
+  /* order button feedback */
+  qa('[data-add]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=q('[data-cart-count]');
+      if(n){n.textContent=String(parseInt(n.textContent||'0',10)+1)}
+      var old=btn.textContent;btn.textContent='اتضاف ✓';btn.disabled=true;
+      setTimeout(function(){btn.textContent=old;btn.disabled=false},1400);
+    });
+  });
+
+  /* safety: never leave content hidden */
+  setTimeout(function(){items.forEach(function(el){el.classList.add('is-in')})},1400);
+
+  /* year */
+  qa('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script></body>
 </html>
